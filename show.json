@@ -1,0 +1,27 @@
+{
+  "naam": "Køen Lounge",
+  "ruimte": "Køen Lounge",
+  "scene_prefix": "KL",
+  "fps": 25,
+  "latentie_ms": 150,
+  "cues": [
+    { "tijd": "00:00:00:00", "label": "Binnenkomst", "overgang": 4,
+      "alle": { "helderheid": 25, "kleurtemperatuur": 2200 } },
+    { "tijd": "00:00:16:00", "label": "Amber gloed", "overgang": 3,
+      "alle": { "helderheid": 40 }, "patroon": ["#ff7a1a", "#ffb347"] },
+    { "tijd": "00:00:32:00", "label": "Diep paars", "overgang": 2,
+      "alle": { "helderheid": 35 }, "patroon": ["#6a1bff", "#2a3bff"] },
+    { "tijd": "00:00:48:00", "label": "Opbouw", "overgang": 1.5,
+      "alle": { "helderheid": 60 }, "patroon": ["#ff2e63", "#6a1bff"] },
+    { "tijd": "00:01:04:00", "label": "Hoogtepunt", "overgang": 0.4,
+      "alle": { "helderheid": 100 }, "patroon": ["#ff2e63", "#ffb347", "#2a3bff"] },
+    { "tijd": "00:01:20:00", "label": "Adem", "overgang": 3,
+      "alle": { "helderheid": 30 }, "patroon": ["#2a3bff", "#00b8a9"] },
+    { "tijd": "00:01:36:00", "label": "Warm terug", "overgang": 4,
+      "alle": { "helderheid": 45, "kleurtemperatuur": 2400 } },
+    { "tijd": "00:01:52:00", "label": "Uitloop", "overgang": 8,
+      "alle": { "helderheid": 15, "kleurtemperatuur": 2000 } },
+    { "label": "Werklicht", "overgang": 1,
+      "alle": { "helderheid": 100, "kleurtemperatuur": 4000 } }
+  ]
+}

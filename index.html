@@ -122,7 +122,7 @@ a { color: var(--led); }
 
   <section class="tc" aria-label="Timecode">
     <div class="tc-time" id="tc">00:00:00:00</div>
-    <div class="tc-meta"><span>Cue <b id="cur-cue">–</b></span><span>Volgende <b id="next-cue">–</b></span></div>
+    <div class="tc-meta"><span>Nu <b id="cur-cue">–</b></span><span>Volgende <b id="next-cue">–</b></span></div>
   </section>
 
   <div class="transport">
@@ -135,7 +135,7 @@ a { color: var(--led); }
   <div class="music" id="music-name">Geen muziek gekozen: de show loopt op de interne klok.</div>
   <audio id="audio" preload="auto"></audio>
 
-  <div class="section-label">Cues</div>
+  <div class="section-label">Looks</div>
   <div class="pads" id="pads"></div>
 
   <div class="pads">
@@ -180,7 +180,7 @@ a { color: var(--led); }
         <button class="btn" id="btn-reset">Standaardshow</button>
       </div>
       <p>Licht eerder: positief als de lampen te laat reageren, negatief bij een bluetoothspeaker (die loopt achter).</p>
-      <p>Opnemen: kies muziek, zet <b>Rec</b> aan, start en tik op elke pad op het moment dat die cue moet komen. Kopieer daarna de show en stuur hem naar Claude om verder te verfijnen.</p>
+      <p>De show draait vanzelf mee met de muziek. Tik een look om hem live te zetten. Met <b>Rec</b> aan zet je die look op dat moment in de show; kopieer daarna de show en stuur hem naar Claude.</p>
     </div>
   </details>
 </main>
@@ -198,49 +198,55 @@ a { color: var(--led); }
   };
 
   var state = {
-    show: null, tl: [], ip: store.get("ip", ""), key: store.get("key", ""), group: store.get("group", ""),
-    lights: {}, groups: {}, scenes: {}, // cue-index -> v1 scene-id
-    playing: false, pointer: -1, activeCue: -1, clockStart: 0, clockOffset: 0,
-    rec: false, dirty: false, wakeLock: null
+    show: null, norm: null, tl: [], ip: store.get("ip", ""), key: store.get("key", ""), group: store.get("group", ""),
+    lights: {}, byName: {}, groups: {}, scenes: {}, // look-naam -> v1 scene-id
+    playing: false, pointer: -1, fxPointer: 0, activeLook: null, activeCue: null, clockStart: 0, clockOffset: 0,
+    rec: false, wakeLock: null, dropped: 0
   };
 
   function log(msg, kind) { var el = $("log"); el.textContent = msg; el.className = "log" + (kind ? " " + kind : ""); }
 
   // ---------- bridge (v1-API, lokaal) ----------
+  function url(path, noKey) { return "https://" + state.ip + "/api" + (noKey ? "" : "/" + state.key) + path; }
+  function parse(res) {
+    return res.json().then(function (data) {
+      var err = Array.isArray(data) && data.filter(function (d) { return d.error; })[0];
+      if (err) { var e = new Error(err.error.description); e.type = err.error.type; throw e; }
+      return data;
+    });
+  }
+
+  // Instellen en ophalen: netjes achter elkaar, ±8 per seconde.
   var queue = Promise.resolve(), lastCall = 0;
   function bridge(method, path, body, noKey) {
     if (!state.ip) return Promise.reject(new Error("Vul eerst het IP-adres van de bridge in."));
-    var url = "https://" + state.ip + "/api" + (noKey ? "" : "/" + state.key) + path;
-    // Rustig aan: maximaal ±8 aanvragen per seconde, zoals Hue adviseert.
     var run = function () {
       var wait = Math.max(0, lastCall + 120 - Date.now());
       return new Promise(function (r) { setTimeout(r, wait); }).then(function () {
         lastCall = Date.now();
-        return fetch(url, { method: method, body: body == null ? undefined : JSON.stringify(body) });
-      }).then(function (res) { return res.json(); }).then(function (data) {
-        var err = Array.isArray(data) && data.filter(function (d) { return d.error; })[0];
-        if (err) { var e = new Error(err.error.description); e.type = err.error.type; throw e; }
-        return data;
-      });
+        return fetch(url(path, noKey), { method: method, body: body == null ? undefined : JSON.stringify(body) });
+      }).then(parse);
     };
     var p = queue.then(run, run);
     queue = p.catch(function () {});
     return p;
   }
 
-  // Groepscommando's: laatste wint, minimaal 400 ms ertussen.
-  var groupPending = null, groupTimer = null, lastGroup = 0;
-  function groupAction(body) {
-    groupPending = body;
-    if (groupTimer) return;
-    var fire = function () {
-      groupTimer = null;
-      var b = groupPending; groupPending = null; lastGroup = Date.now();
-      if (!b || !state.group) return;
-      bridge("PUT", "/groups/" + state.group + "/action", b).catch(function (e) { log("Bridge: " + e.message, "err"); });
-    };
-    var wait = Math.max(0, lastGroup + 400 - Date.now());
-    groupTimer = setTimeout(fire, wait);
+  // Live tijdens de show: direct versturen, met een emmertje van max. 10 per seconde.
+  // Scènewissels gaan altijd voor; een lampeffect dat te laat zou komen vervalt.
+  var bucket = { tokens: 4, last: performance.now() };
+  function refill() {
+    var now = performance.now();
+    bucket.tokens = Math.min(4, bucket.tokens + (now - bucket.last) / 100);
+    bucket.last = now;
+  }
+  function live(method, path, body, priority) {
+    if (!state.ip || !state.key) return;
+    refill();
+    if (!priority && bucket.tokens < 1) { state.dropped++; return; }
+    bucket.tokens -= 1;
+    fetch(url(path), { method: method, body: JSON.stringify(body) }).then(parse)
+      .catch(function (e) { log("Bridge: " + e.message, "err"); });
   }
 
   function setConnected(ok, text) {
@@ -277,6 +283,8 @@ a { color: var(--led); }
   function loadBridge() {
     return Promise.all([bridge("GET", "/lights"), bridge("GET", "/groups"), bridge("GET", "/scenes")]).then(function (r) {
       state.lights = r[0]; state.groups = r[1];
+      state.byName = {};
+      Object.keys(state.lights).forEach(function (id) { state.byName[state.lights[id].name.toLowerCase()] = id; });
       var sel = $("room"); sel.innerHTML = "";
       var wanted = (state.show.ruimte || "").toLowerCase();
       Object.keys(state.groups).forEach(function (gid) {
@@ -289,20 +297,23 @@ a { color: var(--led); }
       if (state.group && state.groups[state.group]) sel.value = state.group; else state.group = sel.value;
       store.set("group", state.group);
       matchScenes(r[2]);
+      prepareFx();
       var g = state.groups[state.group];
       setConnected(true, g ? g.name : "Verbonden");
-      var missing = state.show.cues.filter(function (c, i) { return !state.scenes[i]; }).length;
-      log(missing ? missing + " cue(s) staan nog niet op de bridge: tik op ‘Show op bridge zetten’." : "Klaar voor de show.", missing ? "" : "ok");
+      var missing = usedLooks().filter(function (n) { return !state.scenes[n]; }).length;
+      log(missing ? missing + " look(s) staan nog niet op de bridge: tik op ‘Show op bridge zetten’." : "Klaar voor de show.", missing ? "" : "ok");
     }).catch(function (e) { log(e.message, "err"); });
   }
 
+  function usedLooks() { return Object.keys(state.norm.looks); }
+
   function matchScenes(scenes) {
     state.scenes = {};
-    state.show.cues.forEach(function (cue, i) {
-      var name = C.sceneName(state.show, cue, i);
+    usedLooks().forEach(function (name) {
+      var full = C.sceneName(state.show, name);
       Object.keys(scenes).forEach(function (sid) {
         var s = scenes[sid];
-        if (s.name === name && String(s.group) === String(state.group)) state.scenes[i] = sid;
+        if (s.name === full && String(s.group) === String(state.group)) state.scenes[name] = sid;
       });
     });
   }
@@ -313,41 +324,63 @@ a { color: var(--led); }
     return g.lights.map(function (lid) { return { id: lid, light: state.lights[lid] }; }).filter(function (x) { return x.light; });
   }
 
+  // Elke look wordt één scène. Bestaat hij al, dan wordt hij vervangen.
   function installShow() {
     var lights;
     try { lights = groupLights(); } catch (e) { return log(e.message, "err"); }
-    var cues = state.show.cues, i = 0;
+    var names = usedLooks(), i = 0;
     var next = function () {
-      if (i >= cues.length) { log("Show staat op de bridge: " + cues.length + " scènes.", "ok"); return; }
-      var cue = cues[i], idx = i; i++;
-      log("Scène " + (idx + 1) + "/" + cues.length + ": " + (cue.label || ""));
+      if (i >= names.length) { log("Show staat op de bridge: " + names.length + " scènes.", "ok"); prepareFx(); return; }
+      var name = names[i], look = state.norm.looks[name]; i++;
+      log("Scène " + i + "/" + names.length + ": " + name);
       var states = {};
-      lights.forEach(function (x, n) { states[x.id] = C.toLightState(C.cueStateFor(cue, x.light, n), x.light); });
-      var sid = state.scenes[idx], p;
-      if (sid) {
-        p = Object.keys(states).reduce(function (acc, lid) {
-          return acc.then(function () { return bridge("PUT", "/scenes/" + sid + "/lightstates/" + lid, states[lid]); });
-        }, Promise.resolve());
-      } else {
-        p = bridge("POST", "/scenes", { name: C.sceneName(state.show, cue, idx), type: "GroupScene", group: String(state.group), recycle: false, lightstates: states })
-          .then(function (d) { state.scenes[idx] = d[0].success.id; });
-      }
-      return p.then(next);
+      lights.forEach(function (x, n) { states[x.id] = C.toLightState(C.lookStateFor(look, x.light, n), x.light); });
+      var old = state.scenes[name];
+      var p = old ? bridge("DELETE", "/scenes/" + old).catch(function () {}) : Promise.resolve();
+      return p.then(function () {
+        return bridge("POST", "/scenes", { name: C.sceneName(state.show, name), type: "GroupScene", group: String(state.group), recycle: false, lightstates: states });
+      }).then(function (d) { state.scenes[name] = d[0].success.id; }).then(next);
     };
     Promise.resolve().then(next).catch(function (e) { log("Installeren mislukt: " + e.message, "err"); });
   }
 
-  // ---------- cues afvuren ----------
+  // Lampnamen in de effecten koppelen aan lamp-id's en v1-standen alvast uitrekenen.
+  function prepareFx() {
+    var missing = {};
+    state.norm.fx.forEach(function (f) {
+      f.cmds = [];
+      f.lampen.forEach(function (name) {
+        var id = state.byName[String(name).toLowerCase()];
+        if (!id) { missing[name] = 1; return; }
+        f.cmds.push({ id: id, light: state.lights[id] });
+      });
+    });
+    var m = Object.keys(missing);
+    if (m.length) log("Niet gevonden op de bridge: " + m.join(", "), "err");
+  }
+
+  // ---------- afvuren ----------
   function speed() { return SPEEDS[+$("speed").value]; }
 
-  function fireCue(idx, quick) {
-    var cue = state.show.cues[idx];
-    if (!cue) return;
-    state.activeCue = idx; renderActive();
-    var sid = state.scenes[idx];
-    if (!sid) { log("Cue " + (idx + 1) + " staat nog niet op de bridge.", "err"); return; }
-    var t = quick ? 0.4 : (cue.overgang != null ? cue.overgang : 1) / speed();
-    groupAction({ scene: sid, transitiontime: Math.round(t * 10) });
+  function recallLook(name, transition) {
+    state.activeLook = name; renderActive();
+    var sid = state.scenes[name];
+    if (!sid) { log("Look ‘" + name + "’ staat nog niet op de bridge.", "err"); return; }
+    if (!state.group) return;
+    live("PUT", "/groups/" + state.group + "/action", { scene: sid, transitiontime: Math.round(transition * 10) }, true);
+  }
+
+  function fireCue(c, quick) {
+    state.activeCue = c;
+    recallLook(c.look, quick ? 0.4 : c.overgang / speed());
+  }
+
+  function fireFx(f) {
+    if (!f.cmds) return;
+    var sp = speed();
+    f.cmds.forEach(function (c) {
+      live("PUT", "/lights/" + c.id + "/state", C.toLightState(f.stand, c.light, f.overgang / sp), false);
+    });
   }
 
   // ---------- klok: muziek of interne klok ----------
@@ -359,18 +392,22 @@ a { color: var(--led); }
   }
   function duration() {
     if (hasAudio() && isFinite(audio.duration)) return audio.duration;
+    if (state.show.duur) return state.show.duur;
     var last = state.tl.length ? state.tl[state.tl.length - 1].t : 0;
     return Math.max(30, last + 20);
   }
+  function lead() { return (state.show.latentie_ms != null ? state.show.latentie_ms : 120) / 1000; }
 
   function syncToPosition(quick) {
-    state.pointer = C.activeAt(state.tl, now());
-    if (state.pointer >= 0) fireCue(state.tl[state.pointer].index, quick);
+    var t = now();
+    state.pointer = C.activeAt(state.tl, t);
+    state.fxPointer = C.fxIndexAt(state.norm.fx, t + lead());
+    if (state.pointer >= 0) fireCue(state.tl[state.pointer], quick);
   }
 
   function play() {
     if (state.playing) return pause();
-    state.playing = true;
+    state.playing = true; state.dropped = 0;
     if (hasAudio()) audio.play().catch(function (e) { log("Afspelen lukt niet: " + e.message, "err"); });
     else state.clockStart = performance.now();
     $("btn-play").setAttribute("aria-pressed", "true"); $("btn-play").textContent = "❚❚ Pauze";
@@ -382,6 +419,7 @@ a { color: var(--led); }
     state.playing = false;
     $("btn-play").setAttribute("aria-pressed", "false"); $("btn-play").textContent = "▶ Start";
     if (state.wakeLock) { state.wakeLock.release().catch(function () {}); state.wakeLock = null; }
+    if (state.dropped) log(state.dropped + " lampeffect(en) overgeslagen om de bridge niet te overbelasten.");
   }
   function seek(sec) {
     sec = Math.max(0, Math.min(duration(), sec));
@@ -391,58 +429,73 @@ a { color: var(--led); }
   }
 
   function tick() {
-    var t = now(), lead = (state.show.latentie_ms != null ? state.show.latentie_ms : 150) / 1000;
+    var t = now(), ahead = t + lead();
+    // Verspringt de muziek (spoelen, vergrendelscherm), dan niet alles inhalen maar opnieuw aansluiten.
+    if (state.playing && state.lastT != null && (t < state.lastT - 0.05 || t > state.lastT + 0.75)) syncToPosition(true);
+    state.lastT = t;
     if (state.playing) {
-      while (state.pointer + 1 < state.tl.length && state.tl[state.pointer + 1].t <= t + lead) {
-        state.pointer++; fireCue(state.tl[state.pointer].index, false);
+      while (state.pointer + 1 < state.tl.length && state.tl[state.pointer + 1].t <= ahead) {
+        state.pointer++; fireCue(state.tl[state.pointer], false);
+      }
+      var fx = state.norm.fx;
+      while (state.fxPointer < fx.length && fx[state.fxPointer].t <= ahead) {
+        var f = fx[state.fxPointer++];
+        if (ahead - f.t < 0.25) fireFx(f); else state.dropped++; // te laat: overslaan
       }
       if (!hasAudio() && t >= duration()) pause();
     }
-    $("tc").textContent = C.formatTimecode(t, state.show.fps);
-    var cur = state.activeCue >= 0 ? state.show.cues[state.activeCue] : null;
-    $("cur-cue").textContent = cur ? (state.activeCue + 1) + " " + (cur.label || "") : "–";
+    $("tc").textContent = C.formatTimecode(t, state.norm.fps);
+    var cur = state.activeCue;
+    $("cur-cue").textContent = cur ? cur.label : (state.activeLook || "–");
     var nx = state.tl[state.pointer + 1];
-    $("next-cue").textContent = nx ? (state.show.cues[nx.index].label || "") + " −" + Math.max(0, nx.t - t).toFixed(1) + "s" : "–";
+    $("next-cue").textContent = nx ? nx.label + " −" + Math.max(0, nx.t - t).toFixed(1) + "s" : "–";
     $("tl-fill").style.width = (t / duration() * 100) + "%";
     requestAnimationFrame(tick);
   }
 
   audio.addEventListener("ended", pause);
+  audio.addEventListener("seeked", function () { if (state.playing) { state.lastT = now(); syncToPosition(true); } });
   audio.addEventListener("loadedmetadata", renderTimeline);
 
   // ---------- weergave ----------
   function kelvinCss(k) {
     if (k <= 2200) return "#ff9a3c"; if (k <= 2700) return "#ffb46b"; if (k <= 3500) return "#ffd3a0"; if (k <= 4500) return "#ffe9cf"; return "#f3f5ff";
   }
-  function cueColors(cue) {
-    if (cue.patroon && cue.patroon.length) return cue.patroon;
-    var a = cue.alle || {};
-    if (a.aan === false) return ["#111"];
-    if (a.kleur) return [a.kleur];
-    return [kelvinCss(a.kleurtemperatuur || 2700)];
+  function stateCss(st) {
+    if (!st || st.aan === false) return null;
+    if (st.kleur) return st.kleur;
+    if (st.kleurtemperatuur == null && st.helderheid == null) return null; // schakelaar
+    return kelvinCss(st.kleurtemperatuur || 2700);
+  }
+  function lookColors(look) {
+    var out = [];
+    var add = function (c) { if (c && out.indexOf(c) < 0) out.push(c); };
+    (look.patroon || []).forEach(add);
+    add(stateCss(look.alle));
+    Object.keys(look.lampen || {}).forEach(function (n) { add(stateCss(look.lampen[n])); });
+    return out.length ? out.slice(0, 5) : ["#111"];
   }
 
   function renderPads() {
     var wrap = $("pads"); wrap.innerHTML = "";
-    state.show.cues.forEach(function (cue, i) {
+    state.norm.pads.forEach(function (name, i) {
       var b = document.createElement("button");
-      b.className = "pad"; b.dataset.idx = i;
-      var cols = cueColors(cue);
-      b.style.setProperty("--glow", cols[0]);
-      var sw = cols.length > 1 ? "linear-gradient(90deg," + cols.join(",") + ")" : cols[0];
-      var at = cue.tijd != null ? C.formatTimecode(C.parseTime(cue.tijd, state.show.fps), state.show.fps).slice(3, 8) : "pad";
+      b.className = "pad"; b.dataset.look = name;
+      var cols = lookColors(state.norm.looks[name]);
+      b.style.setProperty("--glow", cols[0] === "#111" ? "#555" : cols[0]);
+      var uses = state.norm.cues.filter(function (c) { return c.look === name && c.t != null; }).length;
       b.innerHTML = '<span class="num"></span><span class="lbl"></span><span class="sw"></span><span class="at"></span>';
       b.querySelector(".num").textContent = String(i + 1).padStart(2, "0");
-      b.querySelector(".lbl").textContent = cue.label || "Cue";
-      b.querySelector(".sw").style.background = sw;
-      b.querySelector(".at").textContent = at;
-      b.addEventListener("click", function () { padPressed(i); });
+      b.querySelector(".lbl").textContent = name;
+      b.querySelector(".sw").style.background = cols.length > 1 ? "linear-gradient(90deg," + cols.join(",") + ")" : cols[0];
+      b.querySelector(".at").textContent = uses ? uses + "× in show" : "pad";
+      b.addEventListener("click", function () { padPressed(name); });
       wrap.appendChild(b);
     });
     renderActive(); renderTimeline();
   }
   function renderActive() {
-    Array.prototype.forEach.call(document.querySelectorAll("#pads .pad"), function (p) { p.classList.toggle("active", +p.dataset.idx === state.activeCue); });
+    Array.prototype.forEach.call(document.querySelectorAll("#pads .pad"), function (p) { p.classList.toggle("active", p.dataset.look === state.activeLook); });
   }
   function renderTimeline() {
     var tlEl = $("timeline");
@@ -450,7 +503,7 @@ a { color: var(--led); }
     var d = duration();
     state.tl.forEach(function (c) {
       var m = document.createElement("div"); m.className = "mark";
-      m.style.left = (c.t / d * 100) + "%"; m.style.background = cueColors(state.show.cues[c.index])[0];
+      m.style.left = (c.t / d * 100) + "%"; m.style.background = lookColors(state.norm.looks[c.look])[0];
       tlEl.appendChild(m);
     });
   }
@@ -461,27 +514,37 @@ a { color: var(--led); }
     ul.hidden = !w.length;
   }
 
-  function padPressed(i) {
+  function padPressed(name) {
     if (state.rec && state.playing) {
-      state.show.cues[i].tijd = C.formatTimecode(now(), state.show.fps);
-      markDirty(); state.tl = C.timeline(state.show); state.pointer = C.activeAt(state.tl, now());
-      renderPads(); renderWarnings();
-      log("Cue " + (i + 1) + " vastgelegd op " + state.show.cues[i].tijd, "ok");
+      var t = Math.round(now() * 1000) / 1000;
+      state.show.cues.push({ tijd: t, look: name, overgang: 0.3, label: name });
+      state.show.cues.sort(function (a, b) { return C.parseTime(a.tijd) - C.parseTime(b.tijd); });
+      reindex(); store.set("show.v2", state.show);
+      log("‘" + name + "’ vastgelegd op " + C.formatTimecode(t, state.norm.fps), "ok");
     }
-    fireCue(i, false);
+    state.activeCue = null;
+    recallLook(name, 0.3 / speed());
   }
 
   // ---------- show laden en bewaren ----------
+  function reindex() {
+    state.norm = C.normalize(state.show);
+    if (Object.keys(state.lights).length) prepareFx();
+    state.tl = C.timeline(state.norm);
+    state.pointer = C.activeAt(state.tl, now());
+    state.fxPointer = C.fxIndexAt(state.norm.fx, now() + lead());
+    renderPads(); renderWarnings();
+  }
   function setShow(show, fromUser) {
     try { C.validateShow(show); } catch (e) { return log("Show ongeldig: " + e.message, "err"); }
-    state.show = show; state.tl = C.timeline(show); state.pointer = -1; state.activeCue = -1;
+    state.show = show; state.activeLook = null; state.activeCue = null;
     $("show-title").textContent = show.naam || "Show";
-    $("latency").value = show.latentie_ms != null ? show.latentie_ms : 150;
-    if (fromUser) markDirty();
-    renderPads(); renderWarnings();
+    $("latency").value = show.latentie_ms != null ? show.latentie_ms : 120;
+    $("music-name").textContent = show.nummer ? "Kies het nummer: " + show.nummer : $("music-name").textContent;
+    if (fromUser) store.set("show.v2", show);
+    reindex();
     if (state.key && Object.keys(state.groups).length) bridge("GET", "/scenes").then(matchScenes).catch(function () {});
   }
-  function markDirty() { state.dirty = true; store.set("show", state.show); }
   function showJson() { return JSON.stringify(state.show, null, 2); }
 
   function copyText(text, okMsg) {
@@ -490,8 +553,8 @@ a { color: var(--led); }
   }
 
   function loadDefault() {
-    return fetch("show.json").then(function (r) { if (!r.ok) throw 0; return r.json(); })
-      .catch(function () { return fetch("../shows/koen-lounge.json").then(function (r) { if (!r.ok) throw 0; return r.json(); }); });
+    return fetch("show.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .catch(function () { return fetch("../shows/koen-lounge.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); });
   }
 
   // ---------- bediening koppelen ----------
@@ -499,7 +562,7 @@ a { color: var(--led); }
   $("btn-start").addEventListener("click", function () { seek(0); });
   $("btn-rec").addEventListener("click", function () {
     state.rec = !state.rec; this.setAttribute("aria-pressed", String(state.rec));
-    log(state.rec ? "Opnemen aan: tik pads tijdens het afspelen." : "Opnemen uit.");
+    log(state.rec ? "Opnemen aan: tik een look tijdens het afspelen om hem op dat moment in de show te zetten." : "Opnemen uit.");
   });
   $("timeline").addEventListener("pointerdown", function (e) {
     var r = this.getBoundingClientRect(); seek((e.clientX - r.left) / r.width * duration());
@@ -509,14 +572,21 @@ a { color: var(--led); }
     pause(); audio.src = URL.createObjectURL(f); state.clockOffset = 0;
     $("music-name").textContent = "♫ " + f.name;
   });
-  $("pad-blackout").addEventListener("click", function () { state.activeCue = -1; renderActive(); groupAction({ on: false, transitiontime: 3 }); });
-  $("pad-flash").addEventListener("click", function () { groupAction({ alert: "select" }); });
-  $("pad-restore").addEventListener("click", function () {
-    var i = state.pointer >= 0 ? state.tl[state.pointer].index : 0; fireCue(i, true);
+  $("pad-blackout").addEventListener("click", function () {
+    state.activeLook = null; renderActive();
+    if (state.group) live("PUT", "/groups/" + state.group + "/action", { on: false, transitiontime: 3 }, true);
   });
+  $("pad-flash").addEventListener("click", function () { if (state.group) live("PUT", "/groups/" + state.group + "/action", { alert: "select" }, true); });
+  $("pad-restore").addEventListener("click", function () {
+    var c = state.pointer >= 0 ? state.tl[state.pointer] : state.tl[0]; if (c) fireCue(c, true);
+  });
+  var masterTimer = null;
   $("master").addEventListener("input", function () {
-    $("master-out").textContent = this.value + "%";
-    groupAction({ bri: Math.round(this.value / 100 * 254), transitiontime: 2 });
+    var v = this.value; $("master-out").textContent = v + "%";
+    clearTimeout(masterTimer);
+    masterTimer = setTimeout(function () {
+      if (state.group) live("PUT", "/groups/" + state.group + "/action", { bri: Math.round(v / 100 * 254), transitiontime: 2 }, true);
+    }, 250);
   });
   $("speed").addEventListener("input", function () { $("speed-out").textContent = SPEEDS[+this.value] + "×"; });
 
@@ -528,7 +598,7 @@ a { color: var(--led); }
     state.group = this.value; store.set("group", state.group);
     bridge("GET", "/scenes").then(function (s) { matchScenes(s); loadBridge(); });
   });
-  $("latency").addEventListener("change", function () { state.show.latentie_ms = Math.max(-1000, Math.min(1000, +this.value || 0)); markDirty(); });
+  $("latency").addEventListener("change", function () { state.show.latentie_ms = Math.max(-1000, Math.min(1000, +this.value || 0)); store.set("show.v2", state.show); });
   $("btn-install").addEventListener("click", installShow);
   $("btn-inventory").addEventListener("click", function () {
     var lights;
@@ -551,15 +621,16 @@ a { color: var(--led); }
     a.download = "koen-lounge.json"; document.body.appendChild(a); a.click(); a.remove();
   });
   $("btn-reset").addEventListener("click", function () {
-    loadDefault().then(function (s) { store.set("show", null); setShow(s, false); log("Standaardshow geladen.", "ok"); })
+    loadDefault().then(function (s) { store.set("show.v2", null); setShow(s, false); log("Standaardshow geladen.", "ok"); })
       .catch(function () { log("Standaardshow niet gevonden naast deze pagina.", "err"); });
   });
 
   // ---------- start ----------
-  var saved = store.get("show", null);
+  // Een eigen (opgenomen) show gaat voor; anders de show naast deze pagina.
+  var saved = store.get("show.v2", null);
   (saved ? Promise.resolve(saved) : loadDefault()).then(function (s) { setShow(s, false); })
     .catch(function () {
-      setShow({ naam: "Køen Lounge", ruimte: "Køen Lounge", cues: [{ label: "Warm", overgang: 2, alle: { helderheid: 40, kleurtemperatuur: 2400 } }] }, false);
+      setShow({ naam: "KØEN Lounge", ruimte: "KØEN Lounge", looks: { Warm: { alle: { helderheid: 40, kleurtemperatuur: 2400 } } }, cues: [{ look: "Warm" }] }, false);
       $("setup").open = true; log("Geen showbestand gevonden: laad er een via Instellingen.");
     })
     .then(function () {

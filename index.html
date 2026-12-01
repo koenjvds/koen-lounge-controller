@@ -129,10 +129,11 @@ a { color: var(--led); }
     <button class="tbtn" id="btn-start" title="Naar begin">⏮ Begin</button>
     <button class="tbtn play" id="btn-play" aria-pressed="false">▶ Start</button>
     <button class="tbtn rec" id="btn-rec" aria-pressed="false" title="Tik pads tijdens afspelen om hun tijd vast te leggen">● Rec</button>
-    <label class="tbtn file-btn" title="Muziek kiezen">♫ Muziek<input type="file" id="audio-file" accept="audio/*"></label>
+    <label class="tbtn file-btn" title="Muziek kiezen">♫ Muziek<input type="file" id="audio-file"></label>
   </div>
   <div class="timeline" id="timeline" aria-label="Tijdlijn, tik om te springen"><div class="fill" id="tl-fill"></div></div>
   <div class="music" id="music-name">Geen muziek gekozen: de show loopt op de interne klok.</div>
+  <p class="music" id="music-help" hidden>Lukt kiezen niet? Zet het mp3-bestand eerst in de Bestanden-app (bijv. via AirDrop of ‘Bewaar in Bestanden’). Nummers uit de Muziek-app of Spotify kan een website niet openen. Plan B: start het nummer in je muziekapp en tik precies op de eerste klap op Start.</p>
   <audio id="audio" preload="auto"></audio>
 
   <div class="section-label">Looks</div>
@@ -455,7 +456,6 @@ a { color: var(--led); }
 
   audio.addEventListener("ended", pause);
   audio.addEventListener("seeked", function () { if (state.playing) { state.lastT = now(); syncToPosition(true); } });
-  audio.addEventListener("loadedmetadata", renderTimeline);
 
   // ---------- weergave ----------
   function kelvinCss(k) {
@@ -540,7 +540,7 @@ a { color: var(--led); }
     state.show = show; state.activeLook = null; state.activeCue = null;
     $("show-title").textContent = show.naam || "Show";
     $("latency").value = show.latentie_ms != null ? show.latentie_ms : 120;
-    $("music-name").textContent = show.nummer ? "Kies het nummer: " + show.nummer : $("music-name").textContent;
+    if (!audio.src && show.nummer) $("music-name").textContent = "Kies het nummer: " + show.nummer;
     if (fromUser) store.set("show.v2", show);
     reindex();
     if (state.key && Object.keys(state.groups).length) bridge("GET", "/scenes").then(matchScenes).catch(function () {});
@@ -567,11 +567,56 @@ a { color: var(--led); }
   $("timeline").addEventListener("pointerdown", function (e) {
     var r = this.getBoundingClientRect(); seek((e.clientX - r.left) / r.width * duration());
   });
+  // ---------- muziek: kiezen, controleren en onthouden (IndexedDB) ----------
+  function idb(mode, fn) {
+    return new Promise(function (resolve, reject) {
+      try {
+        var req = indexedDB.open("koen-lounge", 1);
+        req.onupgradeneeded = function () { req.result.createObjectStore("files"); };
+        req.onerror = function () { reject(req.error); };
+        req.onsuccess = function () {
+          var tx = req.result.transaction("files", mode), st = tx.objectStore("files");
+          var r = fn(st);
+          tx.oncomplete = function () { resolve(r && r.result); };
+          tx.onerror = function () { reject(tx.error); };
+        };
+      } catch (e) { reject(e); }
+    });
+  }
+  function fmtDur(d) { return Math.floor(d / 60) + ":" + String(Math.round(d % 60)).padStart(2, "0"); }
+  function loadAudio(blob, name, remember) {
+    pause();
+    if (audio.src) URL.revokeObjectURL(audio.src);
+    state.clockOffset = 0;
+    $("music-name").textContent = "♫ " + name + " laden…";
+    audio.onloadedmetadata = function () {
+      var d = audio.duration, msg = "♫ " + name + " (" + fmtDur(d) + ")";
+      if (state.show && state.show.duur && Math.abs(d - state.show.duur) > 2) msg += ": let op, de show is gemaakt voor een nummer van " + fmtDur(state.show.duur);
+      $("music-name").textContent = msg; $("music-help").hidden = true;
+      renderTimeline();
+      if (remember) idb("readwrite", function (st) { return st.put({ name: name, blob: blob }, "audio"); })
+        .then(function () { log("Muziek geladen en onthouden voor de volgende keer.", "ok"); })
+        .catch(function () { log("Muziek geladen.", "ok"); });
+    };
+    audio.onerror = function () {
+      audio.removeAttribute("src"); audio.load();
+      $("music-name").textContent = "Kan ‘" + name + "’ niet afspelen. Kies een mp3- of m4a-bestand.";
+      $("music-help").hidden = false;
+    };
+    audio.src = URL.createObjectURL(blob);
+    audio.load();
+  }
   $("audio-file").addEventListener("change", function () {
-    var f = this.files[0]; if (!f) return;
-    pause(); audio.src = URL.createObjectURL(f); state.clockOffset = 0;
-    $("music-name").textContent = "♫ " + f.name;
+    var f = this.files[0]; this.value = "";
+    if (!f) { $("music-help").hidden = false; return; }
+    loadAudio(f, f.name, true);
   });
+  $("audio-file").addEventListener("click", function () { $("music-help").hidden = false; });
+  function restoreAudio() {
+    return idb("readonly", function (st) { return st.get("audio"); })
+      .then(function (rec) { if (rec && rec.blob && !audio.src) loadAudio(rec.blob, rec.name, false); })
+      .catch(function () {});
+  }
   $("pad-blackout").addEventListener("click", function () {
     state.activeLook = null; renderActive();
     if (state.group) live("PUT", "/groups/" + state.group + "/action", { on: false, transitiontime: 3 }, true);
@@ -634,6 +679,7 @@ a { color: var(--led); }
       $("setup").open = true; log("Geen showbestand gevonden: laad er een via Instellingen.");
     })
     .then(function () {
+      restoreAudio();
       requestAnimationFrame(tick);
       if (state.ip) testConnection(); else { $("setup").open = true; log("Vul het IP-adres van je bridge in om te beginnen."); }
     });

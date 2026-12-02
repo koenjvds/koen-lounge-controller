@@ -155,6 +155,10 @@ a { color: var(--led); }
   <details class="setup" id="setup">
     <summary>Instellingen en show</summary>
     <div class="setup-body">
+      <div class="row">
+        <label class="fld">Show<select id="show-pick"></select></label>
+        <button class="btn primary" id="btn-pick">Laden</button>
+      </div>
       <p>Je iPhone moet op hetzelfde wifi-netwerk zitten als de Hue Bridge. Het IP-adres vind je in de Hue-app onder Instellingen → Bridges → ⓘ.</p>
       <div class="row">
         <label class="fld">IP-adres bridge<input id="ip" inputmode="decimal" placeholder="192.168.1.20" autocomplete="off"></label>
@@ -178,7 +182,6 @@ a { color: var(--led); }
         <label class="btn file-btn">Show laden<input type="file" id="show-file" accept=".json,application/json"></label>
         <button class="btn" id="btn-copy">Show kopiëren</button>
         <button class="btn" id="btn-save">Show opslaan</button>
-        <button class="btn" id="btn-reset">Standaardshow</button>
       </div>
       <p>Licht eerder: positief als de lampen te laat reageren, negatief bij een bluetoothspeaker (die loopt achter).</p>
       <p>De show draait vanzelf mee met de muziek. Tik een look om hem live te zetten. Met <b>Rec</b> aan zet je die look op dat moment in de show; kopieer daarna de show en stuur hem naar Claude.</p>
@@ -303,7 +306,9 @@ a { color: var(--led); }
       var g = state.groups[state.group];
       setConnected(true, g ? g.name : "Verbonden");
       var missing = usedLooks().filter(function (n) { return !state.scenes[n]; }).length;
-      log(missing ? missing + " look(s) staan nog niet op de bridge: tik op ‘Show op bridge zetten’." : "Klaar voor de show.", missing ? "" : "ok");
+      if (missing) log(missing + " look(s) staan nog niet op de bridge: tik op ‘Show op bridge zetten’.");
+      else if (!installedOk()) log("‘" + (state.show.naam || "Deze show") + "’ staat nog niet op de bridge: tik op ‘Show op bridge zetten’.");
+      else log("Klaar voor ‘" + (state.show.naam || "de show") + "’.", "ok");
     }).catch(function (e) { log(e.message, "err"); });
   }
 
@@ -341,7 +346,10 @@ a { color: var(--led); }
     try { lights = showLights(); } catch (e) { return log(e.message, "err"); }
     var names = usedLooks(), i = 0;
     var next = function () {
-      if (i >= names.length) { log("Show staat op de bridge: " + names.length + " scènes.", "ok"); prepareFx(); return; }
+      if (i >= names.length) {
+        store.set("installed." + state.ip, fingerprint(state.show));
+        log("Show staat op de bridge: " + names.length + " scènes.", "ok"); prepareFx(); return;
+      }
       var name = names[i], look = state.norm.looks[name]; i++;
       log("Scène " + i + "/" + names.length + ": " + name);
       var states = {}, ids = [];
@@ -564,10 +572,34 @@ a { color: var(--led); }
     else log("Kopiëren wordt hier niet ondersteund.", "err");
   }
 
-  function loadDefault() {
-    return fetch("show.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
-      .catch(function () { return fetch("../shows/koen-lounge.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); });
+  // ---------- shows kiezen (shows.json naast deze pagina) ----------
+  var catalog = [];
+  function fetchShow(file) {
+    return fetch(file, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(file + " niet gevonden"); return r.json(); });
   }
+  function loadCatalog() {
+    return fetchShow("shows.json").catch(function () { return [{ naam: "Standaardshow", bestand: "show.json" }]; })
+      .then(function (list) {
+        catalog = list;
+        var sel = $("show-pick"); sel.innerHTML = "";
+        list.forEach(function (e) { var o = document.createElement("option"); o.value = e.bestand; o.textContent = e.naam; sel.appendChild(o); });
+        var k = store.get("keuze", null);
+        if (k && list.some(function (e) { return e.bestand === k; })) sel.value = k;
+      });
+  }
+  function loadDefault() {
+    var k = store.get("keuze", null);
+    if (!k || !catalog.some(function (e) { return e.bestand === k; })) k = catalog.length ? catalog[0].bestand : "show.json";
+    return fetchShow(k).catch(function () { return fetchShow("show.json"); })
+      .catch(function () { return fetchShow("../shows/koen-lounge.json"); });
+  }
+  // Onthoudt welke show er op de bridge staat, zodat de pagina kan zeggen wanneer opnieuw zetten nodig is.
+  function fingerprint(show) {
+    var str = JSON.stringify(show.looks || show.cues) + (show.scene_prefix || ""), h = 5381;
+    for (var i = 0; i < str.length; i++) h = ((h * 33) ^ str.charCodeAt(i)) >>> 0;
+    return h.toString(36);
+  }
+  function installedOk() { return store.get("installed." + state.ip, null) === fingerprint(state.show); }
 
   // ---------- bediening koppelen ----------
   $("btn-play").addEventListener("click", play);
@@ -678,15 +710,20 @@ a { color: var(--led); }
     a.href = URL.createObjectURL(new Blob([showJson()], { type: "application/json" }));
     a.download = "koen-lounge.json"; document.body.appendChild(a); a.click(); a.remove();
   });
-  $("btn-reset").addEventListener("click", function () {
-    loadDefault().then(function (s) { store.set("show.v2", null); setShow(s, false); log("Standaardshow geladen.", "ok"); })
-      .catch(function () { log("Standaardshow niet gevonden naast deze pagina.", "err"); });
+  $("btn-pick").addEventListener("click", function () {
+    var file = $("show-pick").value;
+    fetchShow(file).then(function (s) {
+      store.set("keuze", file); store.set("show.v2", null);
+      pause(); setShow(s, false);
+      if (state.key && state.ip) loadBridge(); // kiest ook de ruimte van deze show
+      else log("‘" + (s.naam || file) + "’ geladen.", "ok");
+    }).catch(function (e) { log("Show laden lukte niet: " + e.message, "err"); });
   });
 
   // ---------- start ----------
   // Een eigen (opgenomen) show gaat voor; anders de show naast deze pagina.
   var saved = store.get("show.v2", null);
-  (saved ? Promise.resolve(saved) : loadDefault()).then(function (s) { setShow(s, false); })
+  loadCatalog().then(function () { return saved ? saved : loadDefault(); }).then(function (s) { setShow(s, false); })
     .catch(function () {
       setShow({ naam: "KØEN Lounge", ruimte: "KØEN Lounge", looks: { Warm: { alle: { helderheid: 40, kleurtemperatuur: 2400 } } }, cues: [{ look: "Warm" }] }, false);
       $("setup").open = true; log("Geen showbestand gevonden: laad er een via Instellingen.");

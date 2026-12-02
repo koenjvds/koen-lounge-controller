@@ -166,7 +166,7 @@ a { color: var(--led); }
         <span class="status" id="key-state"></span>
       </div>
       <div class="row">
-        <label class="fld">Ruimte of zone<select id="room"></select></label>
+        <label class="fld">Ruimte of entertainmentgebied<select id="room"></select></label>
         <label class="fld" style="flex:0 1 140px">Licht eerder (ms)<input id="latency" type="number" inputmode="numeric" min="-1000" max="1000" step="10"></label>
       </div>
       <div class="row">
@@ -287,14 +287,15 @@ a { color: var(--led); }
       state.byName = {};
       Object.keys(state.lights).forEach(function (id) { state.byName[state.lights[id].name.toLowerCase()] = id; });
       var sel = $("room"); sel.innerHTML = "";
-      var wanted = (state.show.ruimte || "").toLowerCase();
+      var wanted = (state.show.ruimte || "").toLowerCase(), match = null;
       Object.keys(state.groups).forEach(function (gid) {
         var g = state.groups[gid];
         if (g.type !== "Room" && g.type !== "Zone" && g.type !== "Entertainment") return;
         var o = document.createElement("option"); o.value = gid; o.textContent = g.name + " (" + g.lights.length + " lampen)";
         sel.appendChild(o);
-        if (!state.group && g.name.toLowerCase() === wanted) state.group = gid;
+        if (g.name.toLowerCase() === wanted) match = gid;
       });
+      if (match) state.group = match; // de ruimte uit de show gaat voor
       if (state.group && state.groups[state.group]) sel.value = state.group; else state.group = sel.value;
       store.set("group", state.group);
       matchScenes(r[2]);
@@ -308,15 +309,24 @@ a { color: var(--led); }
 
   function usedLooks() { return Object.keys(state.norm.looks); }
 
+  // Scènes zijn lampscènes met alleen de showlampen; we vinden ze terug op naam.
   function matchScenes(scenes) {
     state.scenes = {};
     usedLooks().forEach(function (name) {
       var full = C.sceneName(state.show, name);
       Object.keys(scenes).forEach(function (sid) {
-        var s = scenes[sid];
-        if (s.name === full && String(s.group) === String(state.group)) state.scenes[name] = sid;
+        if (scenes[sid].name === full) state.scenes[name] = sid;
       });
     });
+  }
+
+  // Alle lampen op de bridge (voor shows die lampen op naam noemen), anders de lampen van de gekozen ruimte.
+  function showLights() {
+    var all = Object.keys(state.lights).map(function (id) { return { id: id, light: state.lights[id] }; });
+    var named = all.filter(function (x) {
+      return usedLooks().some(function (n) { var l = state.norm.looks[n]; return l.lampen && Object.keys(l.lampen).some(function (k) { return k.toLowerCase() === x.light.name.toLowerCase(); }); });
+    });
+    return named.length ? named : groupLights();
   }
 
   function groupLights() {
@@ -325,21 +335,24 @@ a { color: var(--led); }
     return g.lights.map(function (lid) { return { id: lid, light: state.lights[lid] }; }).filter(function (x) { return x.light; });
   }
 
-  // Elke look wordt één scène. Bestaat hij al, dan wordt hij vervangen.
+  // Elke look wordt één lampscène met alleen de lampen die in de look staan. Bestaat hij al, dan wordt hij vervangen.
   function installShow() {
     var lights;
-    try { lights = groupLights(); } catch (e) { return log(e.message, "err"); }
+    try { lights = showLights(); } catch (e) { return log(e.message, "err"); }
     var names = usedLooks(), i = 0;
     var next = function () {
       if (i >= names.length) { log("Show staat op de bridge: " + names.length + " scènes.", "ok"); prepareFx(); return; }
       var name = names[i], look = state.norm.looks[name]; i++;
       log("Scène " + i + "/" + names.length + ": " + name);
-      var states = {};
-      lights.forEach(function (x, n) { states[x.id] = C.toLightState(C.lookStateFor(look, x.light, n), x.light); });
+      var states = {}, ids = [];
+      lights.forEach(function (x, n) {
+        var st = C.lookStateFor(look, x.light, n);
+        if (st) { states[x.id] = C.toLightState(st, x.light); ids.push(x.id); }
+      });
       var old = state.scenes[name];
       var p = old ? bridge("DELETE", "/scenes/" + old).catch(function () {}) : Promise.resolve();
       return p.then(function () {
-        return bridge("POST", "/scenes", { name: C.sceneName(state.show, name), type: "GroupScene", group: String(state.group), recycle: false, lightstates: states });
+        return bridge("POST", "/scenes", { name: C.sceneName(state.show, name), type: "LightScene", lights: ids, recycle: false, lightstates: states });
       }).then(function (d) { state.scenes[name] = d[0].success.id; }).then(next);
     };
     Promise.resolve().then(next).catch(function (e) { log("Installeren mislukt: " + e.message, "err"); });
@@ -367,8 +380,7 @@ a { color: var(--led); }
     state.activeLook = name; renderActive();
     var sid = state.scenes[name];
     if (!sid) { log("Look ‘" + name + "’ staat nog niet op de bridge.", "err"); return; }
-    if (!state.group) return;
-    live("PUT", "/groups/" + state.group + "/action", { scene: sid, transitiontime: Math.round(transition * 10) }, true);
+    live("PUT", "/groups/0/action", { scene: sid, transitiontime: Math.round(transition * 10) }, true);
   }
 
   function fireCue(c, quick) {
@@ -618,6 +630,7 @@ a { color: var(--led); }
       .catch(function () {});
   }
   $("pad-blackout").addEventListener("click", function () {
+    if (state.norm.looks.Blackout && state.scenes.Blackout) { state.activeCue = null; return recallLook("Blackout", 0.3); }
     state.activeLook = null; renderActive();
     if (state.group) live("PUT", "/groups/" + state.group + "/action", { on: false, transitiontime: 3 }, true);
   });

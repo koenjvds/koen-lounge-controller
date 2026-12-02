@@ -1,6 +1,6 @@
 {
   "naam": "KØEN Lounge",
-  "ruimte": "KØEN Lounge",
+  "ruimte": "FILMS",
   "nummer": "Abba - Mamma Mia (Hey Baby Intro 2k24 Love Tonight Show)",
   "duur": 220.05,
   "bpm": 132.0,
@@ -47,12 +47,6 @@
         "Midden": {
           "aan": false
         },
-        "Hue Play 1": {
-          "aan": false
-        },
-        "Hue Play 2": {
-          "aan": false
-        },
         "Play gradient tube 1": {
           "aan": false
         },
@@ -62,22 +56,10 @@
         "Plant lamp": {
           "aan": false
         },
-        "Hue Go 1": {
-          "aan": false
-        },
         "Trap Koen": {
           "aan": false
         },
         "Chrystal K": {
-          "aan": false
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
           "aan": false
         }
       }
@@ -99,12 +81,6 @@
         "Midden": {
           "aan": false
         },
-        "Hue Play 1": {
-          "aan": false
-        },
-        "Hue Play 2": {
-          "aan": false
-        },
         "Play gradient tube 1": {
           "aan": false
         },
@@ -114,22 +90,10 @@
         "Plant lamp": {
           "aan": false
         },
-        "Hue Go 1": {
-          "aan": false
-        },
         "Trap Koen": {
           "aan": false
         },
         "Chrystal K": {
-          "aan": false
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
           "aan": false
         }
       }
@@ -161,16 +125,6 @@
           "helderheid": 100,
           "kleurtemperatuur": 6500
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleurtemperatuur": 6500
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 100,
-          "kleurtemperatuur": 6500
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 100,
@@ -186,11 +140,6 @@
           "helderheid": 100,
           "kleurtemperatuur": 6500
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleurtemperatuur": 6500
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 100,
@@ -200,15 +149,6 @@
           "aan": true,
           "helderheid": 100,
           "kleurtemperatuur": 6500
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -233,12 +173,6 @@
         "Midden": {
           "aan": false
         },
-        "Hue Play 1": {
-          "aan": false
-        },
-        "Hue Play 2": {
-          "aan": false
-        },
         "Play gradient tube 1": {
           "aan": false
         },
@@ -248,24 +182,12 @@
         "Plant lamp": {
           "aan": false
         },
-        "Hue Go 1": {
-          "aan": false
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 5,
           "kleur": "#ff7a00"
         },
         "Chrystal K": {
-          "aan": false
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
           "aan": false
         }
       }
@@ -297,12 +219,6 @@
           "helderheid": 35,
           "kleur": "#4a00ff"
         },
-        "Hue Play 1": {
-          "aan": false
-        },
-        "Hue Play 2": {
-          "aan": false
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 40,
@@ -316,24 +232,12 @@
         "Plant lamp": {
           "aan": false
         },
-        "Hue Go 1": {
-          "aan": false
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 30,
           "kleur": "#ff2d7a"
         },
         "Chrystal K": {
-          "aan": false
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
           "aan": false
         }
       }
@@ -365,16 +269,6 @@
           "helderheid": 15,
           "kleur": "#4a00ff"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 15,
-          "kleur": "#4a00ff"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 15,
-          "kleur": "#4a00ff"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 25,
@@ -390,9 +284,6 @@
           "helderheid": 10,
           "kleur": "#0030ff"
         },
-        "Hue Go 1": {
-          "aan": false
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 8,
@@ -402,15 +293,6 @@
           "aan": true,
           "helderheid": 15,
           "kleur": "#00d5ff"
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -433,12 +315,6 @@
         "Midden": {
           "aan": false
         },
-        "Hue Play 1": {
-          "aan": false
-        },
-        "Hue Play 2": {
-          "aan": false
-        },
         "Play gradient tube 1": {
           "aan": false
         },
@@ -448,22 +324,10 @@
         "Plant lamp": {
           "aan": false
         },
-        "Hue Go 1": {
-          "aan": false
-        },
         "Trap Koen": {
           "aan": false
         },
         "Chrystal K": {
-          "aan": false
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
           "aan": false
         }
       }
@@ -495,16 +359,6 @@
           "helderheid": 25,
           "kleur": "#4a00ff"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 25,
-          "kleur": "#4a00ff"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 25,
-          "kleur": "#4a00ff"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 35,
@@ -520,11 +374,6 @@
           "helderheid": 15,
           "kleur": "#8a00ff"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 15,
-          "kleur": "#8a00ff"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 12,
@@ -534,15 +383,6 @@
           "aan": true,
           "helderheid": 25,
           "kleur": "#ff2d7a"
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -573,16 +413,6 @@
           "helderheid": 55,
           "kleur": "#ff1500"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 55,
-          "kleur": "#ff1500"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 55,
-          "kleur": "#ff1500"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 55,
@@ -598,11 +428,6 @@
           "helderheid": 55,
           "kleur": "#ff1500"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 55,
-          "kleur": "#ff1500"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 55,
@@ -612,15 +437,6 @@
           "aan": true,
           "helderheid": 55,
           "kleur": "#ff1500"
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -651,16 +467,6 @@
           "helderheid": 55,
           "kleur": "#ff1500"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 50,
-          "kleur": "#ff00a0"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 50,
-          "kleur": "#ff00a0"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 60,
@@ -676,11 +482,6 @@
           "helderheid": 30,
           "kleur": "#ff1500"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 40,
-          "kleur": "#ff7a00"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 35,
@@ -690,15 +491,6 @@
           "aan": true,
           "helderheid": 40,
           "kleur": "#ffb000"
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -729,16 +521,6 @@
           "helderheid": 60,
           "kleur": "#8a00ff"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 60,
-          "kleur": "#8a00ff"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 60,
-          "kleur": "#8a00ff"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 70,
@@ -754,11 +536,6 @@
           "helderheid": 45,
           "kleur": "#ff00a0"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 45,
-          "kleur": "#8a00ff"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 45,
@@ -768,15 +545,6 @@
           "aan": true,
           "helderheid": 50,
           "kleur": "#ff2d7a"
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -807,16 +575,6 @@
           "helderheid": 70,
           "kleur": "#0030ff"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 70,
-          "kleur": "#ff00a0"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 70,
-          "kleur": "#ff00a0"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 80,
@@ -832,11 +590,6 @@
           "helderheid": 45,
           "kleur": "#00d5ff"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 55,
-          "kleur": "#ff00a0"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 50,
@@ -846,15 +599,6 @@
           "aan": true,
           "helderheid": 60,
           "kleur": "#9fe8ff"
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -885,16 +629,6 @@
           "helderheid": 70,
           "kleur": "#00ffb0"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 70,
-          "kleur": "#ff4d00"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 70,
-          "kleur": "#ff4d00"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 80,
@@ -910,11 +644,6 @@
           "helderheid": 55,
           "kleur": "#00ffb0"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 50,
-          "kleur": "#ff4d00"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 50,
@@ -924,15 +653,6 @@
           "aan": true,
           "helderheid": 60,
           "kleur": "#ffb000"
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -963,16 +683,6 @@
           "helderheid": 45,
           "kleur": "#ff1500"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 45,
-          "kleur": "#ff1500"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 45,
-          "kleur": "#ff1500"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 45,
@@ -988,11 +698,6 @@
           "helderheid": 45,
           "kleur": "#ff1500"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 45,
-          "kleur": "#ff1500"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 45,
@@ -1002,15 +707,6 @@
           "aan": true,
           "helderheid": 45,
           "kleur": "#ff1500"
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -1041,16 +737,6 @@
           "helderheid": 60,
           "kleur": "#ff4d00"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 60,
-          "kleur": "#ff4d00"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 60,
-          "kleur": "#ff4d00"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 60,
@@ -1066,11 +752,6 @@
           "helderheid": 60,
           "kleur": "#ff4d00"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 60,
-          "kleur": "#ff4d00"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 60,
@@ -1080,15 +761,6 @@
           "aan": true,
           "helderheid": 60,
           "kleur": "#ff4d00"
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -1119,16 +791,6 @@
           "helderheid": 75,
           "kleur": "#ff7a00"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 75,
-          "kleur": "#ff7a00"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 75,
-          "kleur": "#ff7a00"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 75,
@@ -1144,11 +806,6 @@
           "helderheid": 75,
           "kleur": "#ff7a00"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 75,
-          "kleur": "#ff7a00"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 75,
@@ -1158,15 +815,6 @@
           "aan": true,
           "helderheid": 75,
           "kleur": "#ff7a00"
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -1197,16 +845,6 @@
           "helderheid": 100,
           "kleurtemperatuur": 6500
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 90,
-          "kleurtemperatuur": 2700
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 90,
-          "kleurtemperatuur": 2700
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 90,
@@ -1222,11 +860,6 @@
           "helderheid": 90,
           "kleurtemperatuur": 2700
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 90,
-          "kleurtemperatuur": 2700
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 90,
@@ -1236,15 +869,6 @@
           "aan": true,
           "helderheid": 90,
           "kleurtemperatuur": 2700
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -1275,16 +899,6 @@
           "helderheid": 100,
           "kleurtemperatuur": 6500
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleurtemperatuur": 6500
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 100,
-          "kleurtemperatuur": 6500
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 100,
@@ -1300,11 +914,6 @@
           "helderheid": 100,
           "kleurtemperatuur": 6500
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleurtemperatuur": 6500
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 100,
@@ -1314,15 +923,6 @@
           "aan": true,
           "helderheid": 100,
           "kleurtemperatuur": 6500
-        },
-        "Calax": {
-          "aan": true
-        },
-        "Hue smart plug 1": {
-          "aan": true
-        },
-        "PINK PIG": {
-          "aan": true
         }
       }
     },
@@ -1353,16 +953,6 @@
           "helderheid": 100,
           "kleur": "#ff00a0"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#00d5ff"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#00d5ff"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 100,
@@ -1378,11 +968,6 @@
           "helderheid": 100,
           "kleur": "#00d5ff"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#ff00a0"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 100,
@@ -1392,15 +977,6 @@
           "aan": true,
           "helderheid": 100,
           "kleurtemperatuur": 6500
-        },
-        "Calax": {
-          "aan": true
-        },
-        "Hue smart plug 1": {
-          "aan": true
-        },
-        "PINK PIG": {
-          "aan": true
         }
       }
     },
@@ -1431,16 +1007,6 @@
           "helderheid": 100,
           "kleur": "#ff4d00"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#0030ff"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#0030ff"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 100,
@@ -1456,11 +1022,6 @@
           "helderheid": 100,
           "kleur": "#ff4d00"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#0030ff"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 100,
@@ -1470,15 +1031,6 @@
           "aan": true,
           "helderheid": 100,
           "kleur": "#ffb000"
-        },
-        "Calax": {
-          "aan": true
-        },
-        "Hue smart plug 1": {
-          "aan": true
-        },
-        "PINK PIG": {
-          "aan": true
         }
       }
     },
@@ -1509,16 +1061,6 @@
           "helderheid": 100,
           "kleur": "#8a00ff"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#8a00ff"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#8a00ff"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 100,
@@ -1534,11 +1076,6 @@
           "helderheid": 100,
           "kleur": "#ff2d7a"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#ff2d7a"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 100,
@@ -1548,15 +1085,6 @@
           "aan": true,
           "helderheid": 100,
           "kleurtemperatuur": 6500
-        },
-        "Calax": {
-          "aan": true
-        },
-        "Hue smart plug 1": {
-          "aan": true
-        },
-        "PINK PIG": {
-          "aan": true
         }
       }
     },
@@ -1587,16 +1115,6 @@
           "helderheid": 100,
           "kleur": "#00d5ff"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#8a00ff"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#ff00a0"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 100,
@@ -1612,11 +1130,6 @@
           "helderheid": 100,
           "kleur": "#30ff20"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#0030ff"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 100,
@@ -1626,15 +1139,6 @@
           "aan": true,
           "helderheid": 100,
           "kleurtemperatuur": 6500
-        },
-        "Calax": {
-          "aan": true
-        },
-        "Hue smart plug 1": {
-          "aan": true
-        },
-        "PINK PIG": {
-          "aan": true
         }
       }
     },
@@ -1665,16 +1169,6 @@
           "helderheid": 25,
           "kleur": "#4a00ff"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 25,
-          "kleur": "#0030ff"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 25,
-          "kleur": "#0030ff"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 25,
@@ -1690,11 +1184,6 @@
           "helderheid": 25,
           "kleur": "#0030ff"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 25,
-          "kleur": "#0030ff"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 25,
@@ -1704,15 +1193,6 @@
           "aan": true,
           "helderheid": 30,
           "kleur": "#9fe8ff"
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -1743,16 +1223,6 @@
           "helderheid": 30,
           "kleur": "#4a00ff"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 30,
-          "kleur": "#8a00ff"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 30,
-          "kleur": "#8a00ff"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 30,
@@ -1768,11 +1238,6 @@
           "helderheid": 30,
           "kleur": "#8a00ff"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 30,
-          "kleur": "#8a00ff"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 30,
@@ -1782,15 +1247,6 @@
           "aan": true,
           "helderheid": 30,
           "kleur": "#8a00ff"
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -1821,16 +1277,6 @@
           "helderheid": 35,
           "kleur": "#0030ff"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 30,
-          "kleur": "#00d5ff"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 30,
-          "kleur": "#00d5ff"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 30,
@@ -1846,11 +1292,6 @@
           "helderheid": 30,
           "kleur": "#00d5ff"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 30,
-          "kleur": "#00d5ff"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 30,
@@ -1860,15 +1301,6 @@
           "aan": true,
           "helderheid": 45,
           "kleurtemperatuur": 6500
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -1899,16 +1331,6 @@
           "helderheid": 45,
           "kleur": "#ff00a0"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 40,
-          "kleur": "#ff2d7a"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 40,
-          "kleur": "#ff2d7a"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 45,
@@ -1924,11 +1346,6 @@
           "helderheid": 40,
           "kleur": "#ff2d7a"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 40,
-          "kleur": "#ff2d7a"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 40,
@@ -1938,15 +1355,6 @@
           "aan": true,
           "helderheid": 40,
           "kleur": "#ff2d7a"
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -1977,16 +1385,6 @@
           "helderheid": 40,
           "kleur": "#ff1500"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 25,
-          "kleur": "#ff1500"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 25,
-          "kleur": "#ff1500"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 25,
@@ -2002,11 +1400,6 @@
           "helderheid": 25,
           "kleur": "#ff1500"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 25,
-          "kleur": "#ff1500"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 25,
@@ -2016,15 +1409,6 @@
           "aan": true,
           "helderheid": 25,
           "kleur": "#ff1500"
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -2055,16 +1439,6 @@
           "helderheid": 100,
           "kleurtemperatuur": 6500
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#ff2d7a"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#ff2d7a"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 100,
@@ -2080,11 +1454,6 @@
           "helderheid": 100,
           "kleur": "#ff2d7a"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#ff2d7a"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 100,
@@ -2094,15 +1463,6 @@
           "aan": true,
           "helderheid": 100,
           "kleur": "#ff2d7a"
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -2133,16 +1493,6 @@
           "helderheid": 100,
           "kleur": "#ff00a0"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#00d5ff"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#8a00ff"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 100,
@@ -2158,11 +1508,6 @@
           "helderheid": 100,
           "kleur": "#30ff20"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#4a00ff"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 100,
@@ -2172,15 +1517,6 @@
           "aan": true,
           "helderheid": 100,
           "kleurtemperatuur": 6500
-        },
-        "Calax": {
-          "aan": true
-        },
-        "Hue smart plug 1": {
-          "aan": true
-        },
-        "PINK PIG": {
-          "aan": true
         }
       }
     },
@@ -2211,16 +1547,6 @@
           "helderheid": 100,
           "kleur": "#ff1500"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#ff4d00"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#ff4d00"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 100,
@@ -2236,11 +1562,6 @@
           "helderheid": 100,
           "kleur": "#ff1500"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#ff4d00"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 100,
@@ -2250,15 +1571,6 @@
           "aan": true,
           "helderheid": 100,
           "kleurtemperatuur": 6500
-        },
-        "Calax": {
-          "aan": true
-        },
-        "Hue smart plug 1": {
-          "aan": true
-        },
-        "PINK PIG": {
-          "aan": true
         }
       }
     },
@@ -2289,16 +1601,6 @@
           "helderheid": 100,
           "kleur": "#0030ff"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#4a00ff"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#4a00ff"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 100,
@@ -2314,11 +1616,6 @@
           "helderheid": 100,
           "kleur": "#0030ff"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#9fe8ff"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 100,
@@ -2328,15 +1625,6 @@
           "aan": true,
           "helderheid": 100,
           "kleurtemperatuur": 6500
-        },
-        "Calax": {
-          "aan": true
-        },
-        "Hue smart plug 1": {
-          "aan": true
-        },
-        "PINK PIG": {
-          "aan": true
         }
       }
     },
@@ -2367,16 +1655,6 @@
           "helderheid": 100,
           "kleur": "#ff00a0"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#ff00a0"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#ff00a0"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 100,
@@ -2392,11 +1670,6 @@
           "helderheid": 100,
           "kleur": "#ff00a0"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleur": "#ffb000"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 100,
@@ -2406,15 +1679,6 @@
           "aan": true,
           "helderheid": 100,
           "kleurtemperatuur": 6500
-        },
-        "Calax": {
-          "aan": true
-        },
-        "Hue smart plug 1": {
-          "aan": true
-        },
-        "PINK PIG": {
-          "aan": true
         }
       }
     },
@@ -2445,16 +1709,6 @@
           "helderheid": 30,
           "kleur": "#ff7a00"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 30,
-          "kleur": "#ffb000"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 30,
-          "kleur": "#ffb000"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 30,
@@ -2470,11 +1724,6 @@
           "helderheid": 30,
           "kleur": "#ffb000"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 30,
-          "kleur": "#ffb000"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 30,
@@ -2484,15 +1733,6 @@
           "aan": true,
           "helderheid": 50,
           "kleurtemperatuur": 2700
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -2523,16 +1763,6 @@
           "helderheid": 8,
           "kleur": "#ff7a00"
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 8,
-          "kleur": "#ff7a00"
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 8,
-          "kleur": "#ff7a00"
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 8,
@@ -2548,11 +1778,6 @@
           "helderheid": 8,
           "kleur": "#ff7a00"
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 8,
-          "kleur": "#ff7a00"
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 8,
@@ -2562,15 +1787,6 @@
           "aan": true,
           "helderheid": 8,
           "kleur": "#ff7a00"
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -2601,16 +1817,6 @@
           "helderheid": 35,
           "kleurtemperatuur": 2700
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 35,
-          "kleurtemperatuur": 2700
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 35,
-          "kleurtemperatuur": 2700
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 35,
@@ -2626,11 +1832,6 @@
           "helderheid": 35,
           "kleurtemperatuur": 2700
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 35,
-          "kleurtemperatuur": 2700
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 35,
@@ -2640,15 +1841,6 @@
           "aan": true,
           "helderheid": 35,
           "kleurtemperatuur": 2700
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     },
@@ -2679,16 +1871,6 @@
           "helderheid": 100,
           "kleurtemperatuur": 4000
         },
-        "Hue Play 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleurtemperatuur": 4000
-        },
-        "Hue Play 2": {
-          "aan": true,
-          "helderheid": 100,
-          "kleurtemperatuur": 4000
-        },
         "Play gradient tube 1": {
           "aan": true,
           "helderheid": 100,
@@ -2704,11 +1886,6 @@
           "helderheid": 100,
           "kleurtemperatuur": 4000
         },
-        "Hue Go 1": {
-          "aan": true,
-          "helderheid": 100,
-          "kleurtemperatuur": 4000
-        },
         "Trap Koen": {
           "aan": true,
           "helderheid": 100,
@@ -2718,15 +1895,6 @@
           "aan": true,
           "helderheid": 100,
           "kleurtemperatuur": 4000
-        },
-        "Calax": {
-          "aan": false
-        },
-        "Hue smart plug 1": {
-          "aan": false
-        },
-        "PINK PIG": {
-          "aan": false
         }
       }
     }
@@ -2854,66 +2022,73 @@
     {"tijd": 37.77, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff7a00"}, "overgang": 0},
     {"tijd": 37.78, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 65, "kleur": "#ff4d00"}, "overgang": 0.3},
     {"tijd": 38.225, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
+    {"tijd": 38.225, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 38.235, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 55, "kleur": "#ff1500"}, "overgang": 0.3},
     {"tijd": 38.679, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
-    {"tijd": 38.679, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 38.679, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 38.689, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 65, "kleur": "#ff4d00"}, "overgang": 0.3},
     {"tijd": 39.134, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
     {"tijd": 39.144, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff7a00"}, "overgang": 0.3},
     {"tijd": 39.588, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
-    {"tijd": 39.588, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff1500"}, "overgang": 0},
+    {"tijd": 39.588, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 39.598, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff7a00"}, "overgang": 0.3},
     {"tijd": 40.043, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
+    {"tijd": 40.043, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 40.053, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 65, "kleur": "#ff4d00"}, "overgang": 0.3},
     {"tijd": 40.498, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
-    {"tijd": 40.498, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff7a00"}, "overgang": 0},
+    {"tijd": 40.498, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff7a00"}, "overgang": 0},
     {"tijd": 40.508, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 55, "kleur": "#ff1500"}, "overgang": 0.3},
     {"tijd": 40.952, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
     {"tijd": 40.962, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 65, "kleur": "#ff4d00"}, "overgang": 0.3},
     {"tijd": 41.407, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
-    {"tijd": 41.407, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 41.407, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 41.417, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff7a00"}, "overgang": 0.3},
     {"tijd": 41.861, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
+    {"tijd": 41.861, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 41.871, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff7a00"}, "overgang": 0.3},
     {"tijd": 42.316, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
-    {"tijd": 42.316, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff1500"}, "overgang": 0},
+    {"tijd": 42.316, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 42.326, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 65, "kleur": "#ff4d00"}, "overgang": 0.3},
     {"tijd": 42.77, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
     {"tijd": 42.78, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 55, "kleur": "#ff1500"}, "overgang": 0.3},
     {"tijd": 43.225, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
-    {"tijd": 43.225, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff7a00"}, "overgang": 0},
+    {"tijd": 43.225, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff7a00"}, "overgang": 0},
     {"tijd": 43.235, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 65, "kleur": "#ff4d00"}, "overgang": 0.3},
     {"tijd": 43.679, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
+    {"tijd": 43.679, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 43.689, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff7a00"}, "overgang": 0.3},
     {"tijd": 44.134, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
-    {"tijd": 44.134, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 44.134, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 44.144, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff7a00"}, "overgang": 0.3},
     {"tijd": 44.589, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
     {"tijd": 44.599, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 65, "kleur": "#ff4d00"}, "overgang": 0.3},
     {"tijd": 45.043, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
-    {"tijd": 45.043, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff1500"}, "overgang": 0},
+    {"tijd": 45.043, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 45.053, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 55, "kleur": "#ff1500"}, "overgang": 0.3},
     {"tijd": 45.498, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
+    {"tijd": 45.498, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 45.508, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 65, "kleur": "#ff4d00"}, "overgang": 0.3},
     {"tijd": 45.952, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
-    {"tijd": 45.952, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff7a00"}, "overgang": 0},
+    {"tijd": 45.952, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff7a00"}, "overgang": 0},
     {"tijd": 45.962, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff7a00"}, "overgang": 0.3},
     {"tijd": 46.407, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
     {"tijd": 46.417, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff7a00"}, "overgang": 0.3},
     {"tijd": 46.861, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
-    {"tijd": 46.861, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 46.861, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 46.871, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 65, "kleur": "#ff4d00"}, "overgang": 0.3},
     {"tijd": 47.316, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
+    {"tijd": 47.316, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 47.326, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 55, "kleur": "#ff1500"}, "overgang": 0.3},
     {"tijd": 47.77, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
-    {"tijd": 47.77, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff1500"}, "overgang": 0},
+    {"tijd": 47.77, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 47.78, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 65, "kleur": "#ff4d00"}, "overgang": 0.3},
     {"tijd": 48.225, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
     {"tijd": 48.235, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff7a00"}, "overgang": 0.3},
     {"tijd": 48.68, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
-    {"tijd": 48.68, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff7a00"}, "overgang": 0},
+    {"tijd": 48.68, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff7a00"}, "overgang": 0},
     {"tijd": 48.69, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff7a00"}, "overgang": 0.3},
     {"tijd": 49.134, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
+    {"tijd": 49.134, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 49.144, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 65, "kleur": "#ff4d00"}, "overgang": 0.3},
     {"tijd": 49.589, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
     {"tijd": 49.589, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0},
@@ -2921,85 +2096,93 @@
     {"tijd": 50.043, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
     {"tijd": 50.053, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 65, "kleur": "#ff4d00"}, "overgang": 0.3},
     {"tijd": 50.498, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0},
-    {"tijd": 50.498, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff1500"}, "overgang": 0},
+    {"tijd": 50.498, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 50.508, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff7a00"}, "overgang": 0.3},
+    {"tijd": 51.152, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 50, "kleur": "#ff2d7a"}, "overgang": 0.6},
     {"tijd": 51.407, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff2d7a"}, "overgang": 0},
-    {"tijd": 51.407, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 70, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 51.407, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 70, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 51.417, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0.3},
     {"tijd": 51.862, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff2d7a"}, "overgang": 0},
     {"tijd": 51.872, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0.3},
     {"tijd": 52.316, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff2d7a"}, "overgang": 0},
-    {"tijd": 52.316, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 70, "kleur": "#8a00ff"}, "overgang": 0},
+    {"tijd": 52.316, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 70, "kleur": "#8a00ff"}, "overgang": 0},
     {"tijd": 52.326, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 70, "kleur": "#ff00a0"}, "overgang": 0.3},
     {"tijd": 52.771, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff2d7a"}, "overgang": 0},
+    {"tijd": 52.771, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 52.781, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 60, "kleur": "#8a00ff"}, "overgang": 0.3},
     {"tijd": 53.225, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff2d7a"}, "overgang": 0},
-    {"tijd": 53.225, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 70, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 53.225, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 70, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 53.235, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 70, "kleur": "#ff00a0"}, "overgang": 0.3},
     {"tijd": 53.68, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff2d7a"}, "overgang": 0},
     {"tijd": 53.69, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0.3},
     {"tijd": 54.134, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff2d7a"}, "overgang": 0},
-    {"tijd": 54.134, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 70, "kleur": "#8a00ff"}, "overgang": 0},
+    {"tijd": 54.134, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 70, "kleur": "#8a00ff"}, "overgang": 0},
     {"tijd": 54.144, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0.3},
+    {"tijd": 54.789, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 60, "kleur": "#9fe8ff"}, "overgang": 0.6},
     {"tijd": 54.816, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 55.043, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 55.053, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 90, "kleur": "#00d5ff"}, "overgang": 0.3},
     {"tijd": 55.271, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 55.498, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 55.508, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 90, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 55.725, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 55.725, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 55.953, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 55.963, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 56.18, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 56.18, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 56.407, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 56.407, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 56.417, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 70, "kleur": "#0030ff"}, "overgang": 0.3},
-    {"tijd": 56.634, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#0030ff"}, "overgang": 0},
+    {"tijd": 56.634, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 56.862, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 56.872, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 57.089, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 57.089, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 57.316, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 57.326, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 90, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 57.544, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 57.544, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 57.771, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 57.781, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 90, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 57.998, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#0030ff"}, "overgang": 0},
+    {"tijd": 57.998, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 85, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 58.225, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 58.225, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 58.235, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 58.453, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 58.453, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 58.68, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 58.69, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 70, "kleur": "#0030ff"}, "overgang": 0.3},
-    {"tijd": 58.907, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 58.907, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 59.134, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 59.144, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 59.362, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleur": "#0030ff"}, "overgang": 0},
+    {"tijd": 59.362, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 59.589, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 59.599, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 90, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 59.816, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 59.816, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 60.044, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 60.044, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 60.054, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 90, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 60.271, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 60.271, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 60.498, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 60.508, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 60.725, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 85, "kleur": "#0030ff"}, "overgang": 0},
+    {"tijd": 60.725, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 60.953, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 60.963, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 70, "kleur": "#0030ff"}, "overgang": 0.3},
     {"tijd": 61.18, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 61.407, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 61.417, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 61.635, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 61.635, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 61.862, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 61.862, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 61.872, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 90, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 62.089, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#0030ff"}, "overgang": 0},
+    {"tijd": 62.089, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 62.316, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 62.326, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 90, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 62.544, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 62.544, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 62.771, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 62.781, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 62.998, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 62.998, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 63.225, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 63.235, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 70, "kleur": "#0030ff"}, "overgang": 0.3},
-    {"tijd": 63.453, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#0030ff"}, "overgang": 0},
+    {"tijd": 63.453, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 85, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 63.68, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 63.68, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 63.69, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff00a0"}, "overgang": 0.3},
     {"tijd": 63.907, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 64.135, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
@@ -3007,69 +2190,73 @@
     {"tijd": 64.362, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 64.589, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 64.599, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 90, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 64.816, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#0030ff"}, "overgang": 0},
+    {"tijd": 64.816, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 65.044, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 65.054, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 65.271, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 65.271, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 65.698, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 60, "kleur": "#ffb000"}, "overgang": 0.6},
     {"tijd": 65.726, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 65.953, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 65.963, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 90, "kleur": "#ffb000"}, "overgang": 0.3},
     {"tijd": 66.18, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0},
     {"tijd": 66.407, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 66.417, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 90, "kleur": "#ffb000"}, "overgang": 0.3},
-    {"tijd": 66.635, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00ffb0"}, "overgang": 0},
+    {"tijd": 66.635, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00ffb0"}, "overgang": 0},
     {"tijd": 66.862, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 66.872, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 67.089, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 67.089, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 67.317, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 67.317, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 67.327, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 70, "kleur": "#00ffb0"}, "overgang": 0.3},
-    {"tijd": 67.544, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0},
+    {"tijd": 67.544, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0},
     {"tijd": 67.771, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 67.781, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 67.998, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00ffb0"}, "overgang": 0},
+    {"tijd": 67.998, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00ffb0"}, "overgang": 0},
     {"tijd": 68.226, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 68.236, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 90, "kleur": "#ffb000"}, "overgang": 0.3},
-    {"tijd": 68.453, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 68.453, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 68.68, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 68.69, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 90, "kleur": "#ffb000"}, "overgang": 0.3},
     {"tijd": 69.135, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
-    {"tijd": 69.135, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 69.135, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 69.145, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 69.248, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 69.362, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 69.248, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 69.362, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 69.589, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 69.599, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 70, "kleur": "#00ffb0"}, "overgang": 0.3},
     {"tijd": 70.044, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 70.054, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 70.271, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0},
+    {"tijd": 70.271, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0},
     {"tijd": 70.498, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 70.508, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 90, "kleur": "#ffb000"}, "overgang": 0.3},
-    {"tijd": 70.726, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00ffb0"}, "overgang": 0},
+    {"tijd": 70.726, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00ffb0"}, "overgang": 0},
     {"tijd": 70.953, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 70.953, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 70.963, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 90, "kleur": "#ffb000"}, "overgang": 0.3},
-    {"tijd": 71.18, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 71.18, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 71.408, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 71.418, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 71.635, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0},
+    {"tijd": 71.635, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0},
     {"tijd": 71.862, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 71.872, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 70, "kleur": "#00ffb0"}, "overgang": 0.3},
     {"tijd": 72.089, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00ffb0"}, "overgang": 0},
     {"tijd": 72.317, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 72.327, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff2d7a"}, "overgang": 0.3},
     {"tijd": 72.771, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
-    {"tijd": 72.771, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 72.771, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 72.781, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 90, "kleur": "#ffb000"}, "overgang": 0.3},
-    {"tijd": 72.885, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 72.999, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 72.885, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 72.999, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 73.226, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 73.236, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 90, "kleur": "#ffb000"}, "overgang": 0.3},
     {"tijd": 73.68, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 73.69, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 73.908, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 73.908, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 74.135, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 74.145, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 70, "kleur": "#00ffb0"}, "overgang": 0.3},
-    {"tijd": 74.362, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0},
+    {"tijd": 74.362, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0},
     {"tijd": 74.589, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 74.589, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 74.599, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff2d7a"}, "overgang": 0.3},
     {"tijd": 74.817, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00ffb0"}, "overgang": 0},
     {"tijd": 75.044, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
@@ -3077,28 +2264,29 @@
     {"tijd": 75.271, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 75.499, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 75.509, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 90, "kleur": "#ffb000"}, "overgang": 0.3},
-    {"tijd": 75.726, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0},
+    {"tijd": 75.726, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0},
     {"tijd": 75.953, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 75.963, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff2d7a"}, "overgang": 0.3},
     {"tijd": 76.408, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
-    {"tijd": 76.408, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 76.408, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 76.418, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 70, "kleur": "#00ffb0"}, "overgang": 0.3},
-    {"tijd": 76.521, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 76.635, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 76.521, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 76.635, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 76.862, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 76.872, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff2d7a"}, "overgang": 0.3},
     {"tijd": 77.317, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 77.327, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 90, "kleur": "#ffb000"}, "overgang": 0.3},
-    {"tijd": 77.544, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00ffb0"}, "overgang": 0},
+    {"tijd": 77.544, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00ffb0"}, "overgang": 0},
     {"tijd": 77.771, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 77.781, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 90, "kleur": "#ffb000"}, "overgang": 0.3},
-    {"tijd": 77.999, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 77.999, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 78.226, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 78.226, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 78.236, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 80, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 78.453, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0},
+    {"tijd": 78.453, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleur": "#ff2d7a"}, "overgang": 0},
     {"tijd": 78.681, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 78.691, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 70, "kleur": "#00ffb0"}, "overgang": 0.3},
-    {"tijd": 78.908, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00ffb0"}, "overgang": 0},
+    {"tijd": 78.908, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleur": "#00ffb0"}, "overgang": 0},
     {"tijd": 79.59, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 80.044, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 80.499, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
@@ -3128,22 +2316,22 @@
     {"tijd": 88.908, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 89.135, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 89.145, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0.25},
-    {"tijd": 89.363, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 89.363, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 89.59, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 89.6, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0.25},
-    {"tijd": 89.817, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
+    {"tijd": 89.817, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
     {"tijd": 90.044, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 90.054, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0.25},
-    {"tijd": 90.272, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 90.272, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 90.499, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 90.509, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0.25},
-    {"tijd": 90.726, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 90.726, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 90.954, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 90.964, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0.25},
-    {"tijd": 91.181, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 91.181, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 91.408, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 91.418, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0.25},
-    {"tijd": 91.635, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
+    {"tijd": 91.635, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
     {"tijd": 91.863, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 91.873, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0.25},
     {"tijd": 92.09, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
@@ -3152,32 +2340,32 @@
     {"tijd": 92.545, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 92.772, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 92.782, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0.25},
-    {"tijd": 92.999, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 92.999, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 93.226, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 93.236, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0.25},
-    {"tijd": 93.454, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
+    {"tijd": 93.454, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
     {"tijd": 93.681, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0.25},
     {"tijd": 95.726, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 95.954, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 96.181, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 96.408, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 96.418, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff4d00"}, "overgang": 0.25},
-    {"tijd": 96.636, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 96.636, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 96.863, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 96.873, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff4d00"}, "overgang": 0.25},
-    {"tijd": 97.09, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
+    {"tijd": 97.09, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
     {"tijd": 97.317, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 97.327, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0.25},
-    {"tijd": 97.545, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 97.545, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 97.772, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 97.782, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff4d00"}, "overgang": 0.25},
-    {"tijd": 97.999, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 97.999, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 98.227, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 98.237, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0.25},
-    {"tijd": 98.454, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 98.454, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 98.681, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 98.691, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff4d00"}, "overgang": 0.25},
-    {"tijd": 98.908, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
+    {"tijd": 98.908, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
     {"tijd": 99.136, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 99.146, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff4d00"}, "overgang": 0.25},
     {"tijd": 99.363, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
@@ -3186,32 +2374,32 @@
     {"tijd": 99.818, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 100.045, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 100.055, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff4d00"}, "overgang": 0.25},
-    {"tijd": 100.272, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 100.272, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 100.499, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 100.509, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0.25},
-    {"tijd": 100.727, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
+    {"tijd": 100.727, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
     {"tijd": 100.954, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff4d00"}, "overgang": 0.25},
     {"tijd": 102.999, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 103.227, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 103.454, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 103.681, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 103.691, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0.25},
-    {"tijd": 103.909, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 103.909, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 104.136, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 104.146, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0.25},
-    {"tijd": 104.363, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
+    {"tijd": 104.363, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
     {"tijd": 104.59, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 104.6, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff2d7a"}, "overgang": 0.25},
-    {"tijd": 104.818, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 104.818, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 105.045, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 105.055, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0.25},
-    {"tijd": 105.272, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 105.272, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 105.499, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 105.509, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff2d7a"}, "overgang": 0.25},
-    {"tijd": 105.727, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 105.727, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 105.954, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 105.964, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0.25},
-    {"tijd": 106.181, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
+    {"tijd": 106.181, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
     {"tijd": 106.409, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 106.419, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0.25},
     {"tijd": 106.636, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
@@ -3220,32 +2408,32 @@
     {"tijd": 107.09, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 107.318, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 107.328, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0.25},
-    {"tijd": 107.545, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 107.545, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 107.772, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 107.782, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff2d7a"}, "overgang": 0.25},
-    {"tijd": 108.0, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
+    {"tijd": 108.0, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#8a00ff"}, "overgang": 0},
     {"tijd": 108.227, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0.25},
     {"tijd": 110.272, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 110.5, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 110.727, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 110.954, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 110.964, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0.25},
-    {"tijd": 111.181, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
+    {"tijd": 111.181, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
     {"tijd": 111.409, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 111.419, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0.25},
-    {"tijd": 111.636, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 111.636, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 111.863, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 111.873, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0.25},
-    {"tijd": 112.091, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
+    {"tijd": 112.091, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 112.318, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 112.328, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0.25},
-    {"tijd": 112.545, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 112.545, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 112.772, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 112.782, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0.25},
-    {"tijd": 113.0, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
+    {"tijd": 113.0, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 113.227, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 113.237, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0.25},
-    {"tijd": 113.454, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 113.454, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 113.682, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 113.692, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0.25},
     {"tijd": 113.909, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
@@ -3254,10 +2442,10 @@
     {"tijd": 114.363, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 114.591, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 114.601, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0.25},
-    {"tijd": 114.818, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
+    {"tijd": 114.818, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 115.045, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 115.055, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0.25},
-    {"tijd": 115.273, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 115.273, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 115.5, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0.25},
     {"tijd": 117.545, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 117.773, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
@@ -3276,182 +2464,182 @@
     {"tijd": 119.591, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 119.601, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0.25},
     {"tijd": 119.818, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 30, "kleur": "#ff00a0"}, "overgang": 0},
-    {"tijd": 119.818, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
-    {"tijd": 120.5, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 120.955, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 120.965, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 25, "kleur": "#0030ff"}, "overgang": 1.6},
-    {"tijd": 121.409, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 121.419, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 30, "kleur": "#0030ff"}, "overgang": 1.6},
-    {"tijd": 121.864, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 121.874, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 40, "kleur": "#00d5ff"}, "overgang": 1.6},
-    {"tijd": 122.318, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 122.328, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 25, "kleur": "#4a00ff"}, "overgang": 1.6},
-    {"tijd": 122.773, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 122.783, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 30, "kleur": "#0030ff"}, "overgang": 1.6},
-    {"tijd": 123.227, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 123.237, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 40, "kleur": "#00d5ff"}, "overgang": 1.6},
-    {"tijd": 123.682, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 123.692, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 25, "kleur": "#0030ff"}, "overgang": 1.6},
-    {"tijd": 124.136, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 124.146, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 25, "kleur": "#0030ff"}, "overgang": 1.6},
-    {"tijd": 124.591, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 124.601, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 25, "kleur": "#0030ff"}, "overgang": 1.6},
-    {"tijd": 125.046, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 125.056, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#00d5ff"}, "overgang": 1.6},
-    {"tijd": 125.5, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 125.51, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 25, "kleur": "#0030ff"}, "overgang": 1.6},
-    {"tijd": 125.955, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 125.965, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 30, "kleur": "#9fe8ff"}, "overgang": 1.6},
-    {"tijd": 126.409, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 126.419, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 25, "kleur": "#0030ff"}, "overgang": 1.6},
-    {"tijd": 126.864, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
-    {"tijd": 126.874, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 25, "kleur": "#0030ff"}, "overgang": 1.6},
-    {"tijd": 127.773, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 128.227, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 128.237, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 128.682, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 128.692, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 35, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 129.137, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 129.147, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ff2d7a"}, "overgang": 1.6},
-    {"tijd": 129.591, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 129.601, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 30, "kleur": "#4a00ff"}, "overgang": 1.6},
-    {"tijd": 130.046, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 130.056, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 35, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 130.5, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 130.51, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ff2d7a"}, "overgang": 1.6},
-    {"tijd": 130.955, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 130.965, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 131.409, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 131.419, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 131.864, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 131.874, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 132.318, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 132.328, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 35, "kleur": "#ff2d7a"}, "overgang": 1.6},
-    {"tijd": 132.773, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 132.783, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 133.228, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 133.238, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 133.682, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 133.692, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 134.137, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
-    {"tijd": 134.147, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 135.046, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
-    {"tijd": 135.5, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
-    {"tijd": 135.51, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 30, "kleur": "#00d5ff"}, "overgang": 1.6},
-    {"tijd": 135.955, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
-    {"tijd": 135.965, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 40, "kleur": "#00d5ff"}, "overgang": 1.6},
-    {"tijd": 136.41, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
-    {"tijd": 136.42, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 50, "kleur": "#9fe8ff"}, "overgang": 1.6},
-    {"tijd": 136.864, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
-    {"tijd": 136.874, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 35, "kleur": "#0030ff"}, "overgang": 1.6},
-    {"tijd": 137.319, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
-    {"tijd": 137.329, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 40, "kleur": "#00d5ff"}, "overgang": 1.6},
-    {"tijd": 137.773, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
-    {"tijd": 137.783, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 50, "kleur": "#9fe8ff"}, "overgang": 1.6},
-    {"tijd": 138.228, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
-    {"tijd": 138.238, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#00d5ff"}, "overgang": 1.6},
-    {"tijd": 138.682, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
-    {"tijd": 138.692, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#00d5ff"}, "overgang": 1.6},
-    {"tijd": 139.137, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
-    {"tijd": 139.147, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 30, "kleur": "#00d5ff"}, "overgang": 1.6},
-    {"tijd": 139.591, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
-    {"tijd": 139.601, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#00d5ff"}, "overgang": 1.6},
-    {"tijd": 140.046, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
-    {"tijd": 140.056, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#00d5ff"}, "overgang": 1.6},
-    {"tijd": 140.501, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
-    {"tijd": 140.511, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 45, "kleurtemperatuur": 6500}, "overgang": 1.6},
-    {"tijd": 140.955, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
-    {"tijd": 140.965, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 30, "kleur": "#00d5ff"}, "overgang": 1.6},
-    {"tijd": 141.41, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
-    {"tijd": 141.42, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 30, "kleur": "#00d5ff"}, "overgang": 1.6},
-    {"tijd": 142.319, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 142.773, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 142.783, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 143.228, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 143.238, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 35, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 143.682, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 143.692, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ff2d7a"}, "overgang": 1.6},
-    {"tijd": 144.137, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 144.147, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 30, "kleur": "#4a00ff"}, "overgang": 1.6},
-    {"tijd": 144.592, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 144.602, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 35, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 145.046, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 145.056, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ff2d7a"}, "overgang": 1.6},
-    {"tijd": 145.501, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 145.511, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 145.955, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 145.965, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 146.41, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 146.42, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 146.864, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 146.874, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 35, "kleur": "#ff2d7a"}, "overgang": 1.6},
-    {"tijd": 147.319, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 147.329, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 147.774, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 147.784, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 148.228, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
-    {"tijd": 148.238, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 149.137, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 80, "kleur": "#9fe8ff"}, "overgang": 0.3},
-    {"tijd": 149.592, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#9fe8ff"}, "overgang": 0.3},
-    {"tijd": 149.602, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ff2d7a"}, "overgang": 1.6},
-    {"tijd": 150.046, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 80, "kleur": "#9fe8ff"}, "overgang": 0.3},
-    {"tijd": 150.056, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 50, "kleur": "#ff2d7a"}, "overgang": 1.6},
-    {"tijd": 150.501, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 80, "kleur": "#9fe8ff"}, "overgang": 0.3},
-    {"tijd": 150.511, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 60, "kleurtemperatuur": 6500}, "overgang": 1.6},
-    {"tijd": 150.955, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 80, "kleur": "#9fe8ff"}, "overgang": 0.3},
-    {"tijd": 150.965, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 45, "kleur": "#ff00a0"}, "overgang": 1.6},
-    {"tijd": 151.41, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#9fe8ff"}, "overgang": 0.3},
-    {"tijd": 151.42, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 50, "kleur": "#ff2d7a"}, "overgang": 1.6},
-    {"tijd": 151.865, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 80, "kleur": "#9fe8ff"}, "overgang": 0.3},
-    {"tijd": 151.875, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 60, "kleurtemperatuur": 6500}, "overgang": 1.6},
-    {"tijd": 152.319, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 80, "kleur": "#9fe8ff"}, "overgang": 0.3},
-    {"tijd": 152.329, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 45, "kleur": "#8a00ff"}, "overgang": 1.6},
-    {"tijd": 153.228, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 153.683, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 154.137, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 154.592, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 155.046, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 10, "kleur": "#ff1500"}, "overgang": 0},
-    {"tijd": 155.501, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 10, "kleur": "#ff1500"}, "overgang": 0},
-    {"tijd": 155.956, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 10, "kleur": "#ff1500"}, "overgang": 0},
-    {"tijd": 156.637, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 156.865, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 157.092, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 157.319, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 157.547, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 20, "kleur": "#ff2d7a"}, "overgang": 0},
-    {"tijd": 157.774, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 20, "kleur": "#ff2d7a"}, "overgang": 0},
-    {"tijd": 158.001, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 20, "kleur": "#ff2d7a"}, "overgang": 0},
-    {"tijd": 158.228, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 20, "kleur": "#ff2d7a"}, "overgang": 0},
+    {"tijd": 119.818, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 120.5, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
+    {"tijd": 120.955, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
+    {"tijd": 120.965, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 30, "kleur": "#9fe8ff"}, "overgang": 1.6},
+    {"tijd": 121.409, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
+    {"tijd": 121.419, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 25, "kleur": "#0030ff"}, "overgang": 1.6},
+    {"tijd": 121.864, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
+    {"tijd": 121.874, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 30, "kleur": "#0030ff"}, "overgang": 1.6},
+    {"tijd": 122.318, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
+    {"tijd": 122.328, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 40, "kleur": "#00d5ff"}, "overgang": 1.6},
+    {"tijd": 122.773, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
+    {"tijd": 122.783, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 25, "kleur": "#4a00ff"}, "overgang": 1.6},
+    {"tijd": 123.227, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
+    {"tijd": 123.237, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#00d5ff"}, "overgang": 1.6},
+    {"tijd": 123.682, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
+    {"tijd": 123.692, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 30, "kleur": "#0030ff"}, "overgang": 1.6},
+    {"tijd": 124.136, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
+    {"tijd": 124.146, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 25, "kleur": "#0030ff"}, "overgang": 1.6},
+    {"tijd": 124.591, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
+    {"tijd": 124.601, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 40, "kleur": "#00d5ff"}, "overgang": 1.6},
+    {"tijd": 125.046, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
+    {"tijd": 125.056, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 25, "kleur": "#0030ff"}, "overgang": 1.6},
+    {"tijd": 125.5, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
+    {"tijd": 125.51, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 30, "kleur": "#9fe8ff"}, "overgang": 1.6},
+    {"tijd": 125.955, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
+    {"tijd": 125.965, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 25, "kleur": "#0030ff"}, "overgang": 1.6},
+    {"tijd": 126.409, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
+    {"tijd": 126.419, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 30, "kleur": "#0030ff"}, "overgang": 1.6},
+    {"tijd": 126.864, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 75, "kleur": "#00d5ff"}, "overgang": 0.3},
+    {"tijd": 126.874, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 40, "kleur": "#00d5ff"}, "overgang": 1.6},
+    {"tijd": 127.773, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
+    {"tijd": 128.227, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
+    {"tijd": 128.237, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 128.682, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
+    {"tijd": 128.692, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 129.137, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
+    {"tijd": 129.147, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 35, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 129.591, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
+    {"tijd": 129.601, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ff2d7a"}, "overgang": 1.6},
+    {"tijd": 130.046, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
+    {"tijd": 130.056, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 30, "kleur": "#4a00ff"}, "overgang": 1.6},
+    {"tijd": 130.5, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
+    {"tijd": 130.51, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 35, "kleur": "#ff2d7a"}, "overgang": 1.6},
+    {"tijd": 130.955, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
+    {"tijd": 130.965, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 35, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 131.409, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
+    {"tijd": 131.419, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 131.864, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
+    {"tijd": 131.874, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ff2d7a"}, "overgang": 1.6},
+    {"tijd": 132.318, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
+    {"tijd": 132.328, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 132.773, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
+    {"tijd": 132.783, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 133.228, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
+    {"tijd": 133.238, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 133.682, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
+    {"tijd": 133.692, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 35, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 134.137, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff2d7a"}, "overgang": 0.3},
+    {"tijd": 134.147, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ff2d7a"}, "overgang": 1.6},
+    {"tijd": 135.046, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
+    {"tijd": 135.5, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
+    {"tijd": 135.51, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 45, "kleurtemperatuur": 6500}, "overgang": 1.6},
+    {"tijd": 135.955, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
+    {"tijd": 135.965, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 30, "kleur": "#00d5ff"}, "overgang": 1.6},
+    {"tijd": 136.41, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
+    {"tijd": 136.42, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 40, "kleur": "#00d5ff"}, "overgang": 1.6},
+    {"tijd": 136.864, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
+    {"tijd": 136.874, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 50, "kleur": "#9fe8ff"}, "overgang": 1.6},
+    {"tijd": 137.319, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
+    {"tijd": 137.329, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 35, "kleur": "#0030ff"}, "overgang": 1.6},
+    {"tijd": 137.773, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
+    {"tijd": 137.783, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#00d5ff"}, "overgang": 1.6},
+    {"tijd": 138.228, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
+    {"tijd": 138.238, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 40, "kleur": "#00d5ff"}, "overgang": 1.6},
+    {"tijd": 138.682, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
+    {"tijd": 138.692, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 30, "kleur": "#00d5ff"}, "overgang": 1.6},
+    {"tijd": 139.137, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
+    {"tijd": 139.147, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 50, "kleur": "#9fe8ff"}, "overgang": 1.6},
+    {"tijd": 139.591, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
+    {"tijd": 139.601, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#00d5ff"}, "overgang": 1.6},
+    {"tijd": 140.046, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
+    {"tijd": 140.056, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 45, "kleurtemperatuur": 6500}, "overgang": 1.6},
+    {"tijd": 140.501, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
+    {"tijd": 140.511, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 30, "kleur": "#00d5ff"}, "overgang": 1.6},
+    {"tijd": 140.955, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
+    {"tijd": 140.965, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 40, "kleur": "#00d5ff"}, "overgang": 1.6},
+    {"tijd": 141.41, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 70, "kleurtemperatuur": 6500}, "overgang": 0.3},
+    {"tijd": 141.42, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 50, "kleur": "#9fe8ff"}, "overgang": 1.6},
+    {"tijd": 142.319, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
+    {"tijd": 142.773, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
+    {"tijd": 142.783, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 143.228, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
+    {"tijd": 143.238, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 143.682, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
+    {"tijd": 143.692, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 35, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 144.137, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
+    {"tijd": 144.147, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ff2d7a"}, "overgang": 1.6},
+    {"tijd": 144.592, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
+    {"tijd": 144.602, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 30, "kleur": "#4a00ff"}, "overgang": 1.6},
+    {"tijd": 145.046, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
+    {"tijd": 145.056, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 35, "kleur": "#ff2d7a"}, "overgang": 1.6},
+    {"tijd": 145.501, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
+    {"tijd": 145.511, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 35, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 145.955, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
+    {"tijd": 145.965, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 146.41, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
+    {"tijd": 146.42, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ff2d7a"}, "overgang": 1.6},
+    {"tijd": 146.864, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
+    {"tijd": 146.874, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 147.319, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
+    {"tijd": 147.329, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 147.774, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
+    {"tijd": 147.784, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 30, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 148.228, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 75, "kleur": "#ff00a0"}, "overgang": 0.3},
+    {"tijd": 148.238, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 35, "kleur": "#8a00ff"}, "overgang": 1.6},
+    {"tijd": 149.137, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 80, "kleur": "#9fe8ff"}, "overgang": 0.3},
+    {"tijd": 149.592, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 80, "kleur": "#9fe8ff"}, "overgang": 0.3},
+    {"tijd": 149.602, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ff2d7a"}, "overgang": 1.6},
+    {"tijd": 150.046, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 80, "kleur": "#9fe8ff"}, "overgang": 0.3},
+    {"tijd": 150.056, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ff2d7a"}, "overgang": 1.6},
+    {"tijd": 150.501, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 80, "kleur": "#9fe8ff"}, "overgang": 0.3},
+    {"tijd": 150.511, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 50, "kleur": "#ff2d7a"}, "overgang": 1.6},
+    {"tijd": 150.955, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 80, "kleur": "#9fe8ff"}, "overgang": 0.3},
+    {"tijd": 150.965, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 60, "kleurtemperatuur": 6500}, "overgang": 1.6},
+    {"tijd": 151.41, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 80, "kleur": "#9fe8ff"}, "overgang": 0.3},
+    {"tijd": 151.42, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 45, "kleur": "#ff00a0"}, "overgang": 1.6},
+    {"tijd": 151.865, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 80, "kleur": "#9fe8ff"}, "overgang": 0.3},
+    {"tijd": 151.875, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ff2d7a"}, "overgang": 1.6},
+    {"tijd": 152.319, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 80, "kleur": "#9fe8ff"}, "overgang": 0.3},
+    {"tijd": 152.329, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 50, "kleur": "#ff2d7a"}, "overgang": 1.6},
+    {"tijd": 153.228, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 153.683, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 154.137, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 154.592, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 155.046, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 155.501, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 155.956, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 10, "kleur": "#ff1500"}, "overgang": 0},
+    {"tijd": 156.637, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 156.865, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 157.092, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 157.319, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 157.547, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 157.774, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 158.001, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 20, "kleur": "#ff2d7a"}, "overgang": 0},
+    {"tijd": 158.228, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 20, "kleur": "#ff2d7a"}, "overgang": 0},
     {"tijd": 158.228, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffffff"}, "overgang": 0},
-    {"tijd": 158.456, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 20, "kleur": "#ff2d7a"}, "overgang": 0},
+    {"tijd": 158.456, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 20, "kleur": "#ff2d7a"}, "overgang": 0},
     {"tijd": 158.456, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff2d7a"}, "overgang": 0},
-    {"tijd": 158.683, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 158.683, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffffff"}, "overgang": 0},
-    {"tijd": 158.91, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 158.683, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 20, "kleur": "#ff2d7a"}, "overgang": 0},
+    {"tijd": 158.683, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffffff"}, "overgang": 0},
+    {"tijd": 158.91, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 20, "kleur": "#ff2d7a"}, "overgang": 0},
     {"tijd": 158.91, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff2d7a"}, "overgang": 0},
-    {"tijd": 159.137, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 159.365, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 159.365, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff2d7a"}, "overgang": 0},
+    {"tijd": 159.137, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 20, "kleur": "#ff2d7a"}, "overgang": 0},
+    {"tijd": 159.365, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 20, "kleur": "#ff2d7a"}, "overgang": 0},
+    {"tijd": 159.365, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff2d7a"}, "overgang": 0},
     {"tijd": 161.183, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 161.41, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 161.638, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 161.865, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 161.875, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0.2},
-    {"tijd": 162.092, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
+    {"tijd": 162.092, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
     {"tijd": 162.319, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 162.329, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0.2},
-    {"tijd": 162.547, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 162.547, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 162.774, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 162.784, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0.2},
-    {"tijd": 163.001, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
+    {"tijd": 163.001, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 163.229, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 163.239, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0.2},
-    {"tijd": 163.456, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 163.456, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 163.683, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 163.693, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0.2},
-    {"tijd": 163.91, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
+    {"tijd": 163.91, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 164.138, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 164.148, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0.2},
-    {"tijd": 164.365, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 164.365, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 164.592, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 164.602, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0.2},
     {"tijd": 164.819, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
@@ -3460,32 +2648,32 @@
     {"tijd": 165.274, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 165.501, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 165.511, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0.2},
-    {"tijd": 165.729, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
+    {"tijd": 165.729, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 165.956, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 165.966, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0.2},
-    {"tijd": 166.183, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 166.183, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 166.41, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0.2},
     {"tijd": 168.456, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 168.683, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 168.911, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 169.138, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 169.148, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
-    {"tijd": 169.365, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
+    {"tijd": 169.365, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
     {"tijd": 169.592, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 169.602, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
-    {"tijd": 169.82, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 169.82, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 170.047, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 170.057, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0.2},
-    {"tijd": 170.274, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
+    {"tijd": 170.274, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 170.501, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 170.511, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0.2},
-    {"tijd": 170.729, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 170.729, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 170.956, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 170.966, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0.2},
-    {"tijd": 171.183, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
+    {"tijd": 171.183, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 171.411, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 171.421, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
-    {"tijd": 171.638, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 171.638, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 171.865, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 171.875, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
     {"tijd": 172.092, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
@@ -3494,31 +2682,32 @@
     {"tijd": 172.547, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 172.774, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 172.784, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0.2},
-    {"tijd": 173.002, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
+    {"tijd": 173.002, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 173.229, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 173.239, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0.2},
-    {"tijd": 173.456, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 173.456, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 173.683, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
     {"tijd": 175.729, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 175.956, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 176.183, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 176.411, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 176.421, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
-    {"tijd": 176.638, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
+    {"tijd": 176.638, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
     {"tijd": 176.865, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 177.32, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 177.433, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 177.547, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 177.62, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.4},
-    {"tijd": 177.661, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 177.733, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.4},
-    {"tijd": 177.774, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 177.847, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0.4},
-    {"tijd": 177.961, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0.4},
-    {"tijd": 178.456, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
+    {"tijd": 176.875, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
+    {"tijd": 177.32, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 177.433, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 177.547, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 177.62, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0.4},
+    {"tijd": 177.661, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 177.733, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.4},
+    {"tijd": 177.774, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 177.888, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 178.002, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 178.456, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 178.684, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 178.694, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
-    {"tijd": 178.911, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 178.911, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 179.138, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 179.148, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
     {"tijd": 179.365, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
@@ -3527,31 +2716,32 @@
     {"tijd": 179.82, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 180.047, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 180.057, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0.2},
-    {"tijd": 180.274, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
+    {"tijd": 180.274, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 180.502, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 180.512, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0.2},
-    {"tijd": 180.729, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 180.729, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 180.956, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
     {"tijd": 183.002, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 183.229, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 183.456, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 183.684, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 183.694, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
-    {"tijd": 183.911, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
+    {"tijd": 183.911, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
     {"tijd": 184.138, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 184.593, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 184.706, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 184.82, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 184.893, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.4},
-    {"tijd": 184.934, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 185.006, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.4},
-    {"tijd": 185.047, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 185.12, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0.4},
-    {"tijd": 185.234, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0.4},
-    {"tijd": 185.729, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
+    {"tijd": 184.148, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
+    {"tijd": 184.593, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 184.706, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 184.82, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 184.893, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0.4},
+    {"tijd": 184.934, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 185.006, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.4},
+    {"tijd": 185.047, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 185.161, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 185.275, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 185.729, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 185.956, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 185.966, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
-    {"tijd": 186.184, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 186.184, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 186.411, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 186.421, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
     {"tijd": 186.638, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
@@ -3560,31 +2750,32 @@
     {"tijd": 187.093, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 187.32, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 187.33, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0.2},
-    {"tijd": 187.547, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
+    {"tijd": 187.547, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 187.775, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 187.785, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0.2},
-    {"tijd": 188.002, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 188.002, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 188.229, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
     {"tijd": 190.275, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 190.502, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 190.729, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 190.957, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 190.967, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0.2},
-    {"tijd": 191.184, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
+    {"tijd": 191.184, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
     {"tijd": 191.411, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 191.866, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 191.979, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 192.093, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 192.166, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0.4},
-    {"tijd": 192.207, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 192.279, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0.4},
-    {"tijd": 192.32, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 192.393, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0.4},
-    {"tijd": 192.507, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0.4},
-    {"tijd": 193.002, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
+    {"tijd": 191.421, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0.2},
+    {"tijd": 191.866, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 191.979, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 192.093, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 192.166, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00ffb0"}, "overgang": 0.4},
+    {"tijd": 192.207, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 192.279, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0.4},
+    {"tijd": 192.32, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 192.434, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 192.548, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 193.002, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 193.229, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 193.239, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0.2},
-    {"tijd": 193.457, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
+    {"tijd": 193.457, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 193.684, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 193.694, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0.2},
     {"tijd": 193.911, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
@@ -3593,26 +2784,28 @@
     {"tijd": 194.366, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
     {"tijd": 194.593, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 194.603, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0.2},
-    {"tijd": 194.82, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
+    {"tijd": 194.82, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#0030ff"}, "overgang": 0},
     {"tijd": 195.048, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 195.058, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0.2},
-    {"tijd": 195.275, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
+    {"tijd": 195.275, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff00a0"}, "overgang": 0},
     {"tijd": 195.502, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0.2},
     {"tijd": 197.548, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0},
     {"tijd": 197.775, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 198.002, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ffb000"}, "overgang": 0},
     {"tijd": 198.23, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 198.24, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
-    {"tijd": 198.457, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
+    {"tijd": 198.457, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#30ff20"}, "overgang": 0},
     {"tijd": 198.684, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 199.139, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 199.252, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 199.366, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 199.439, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.4},
-    {"tijd": 199.48, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 199.552, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.4},
-    {"tijd": 199.593, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
-    {"tijd": 199.666, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff7a00"}, "overgang": 0.4},
+    {"tijd": 198.694, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0.2},
+    {"tijd": 198.911, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleur": "#00d5ff"}, "overgang": 0},
+    {"tijd": 199.139, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 199.252, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 199.366, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 199.439, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 100, "kleur": "#ff1500"}, "overgang": 0.4},
+    {"tijd": 199.48, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 199.593, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 199.707, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
+    {"tijd": 199.821, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 200.275, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 200.502, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
     {"tijd": 200.73, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 100, "kleurtemperatuur": 6500}, "overgang": 0},
@@ -3652,27 +2845,27 @@
     {"tijd": 208.694, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ffb000"}, "overgang": 1.5},
     {"tijd": 209.139, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
     {"tijd": 209.149, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#ffb000"}, "overgang": 1.5},
-    {"tijd": 209.594, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
+    {"tijd": 209.594, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
     {"tijd": 209.604, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ffb000"}, "overgang": 1.5},
-    {"tijd": 210.048, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
-    {"tijd": 210.058, "lampen": ["Hue Play 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#ffb000"}, "overgang": 1.5},
-    {"tijd": 210.503, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
-    {"tijd": 210.513, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 50, "kleurtemperatuur": 2700}, "overgang": 1.5},
-    {"tijd": 210.957, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
-    {"tijd": 210.967, "lampen": ["Hue Go 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#ffb000"}, "overgang": 1.5},
-    {"tijd": 211.412, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
-    {"tijd": 211.422, "lampen": ["Hue Play 2"], "stand": {"aan": true, "helderheid": 30, "kleur": "#ffb000"}, "overgang": 1.5},
-    {"tijd": 211.866, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
-    {"tijd": 211.876, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 60, "kleurtemperatuur": 2700}, "overgang": 1.5},
-    {"tijd": 212.321, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
-    {"tijd": 212.331, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 30, "kleur": "#ffb000"}, "overgang": 1.5},
-    {"tijd": 212.775, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
-    {"tijd": 212.785, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 30, "kleur": "#ff7a00"}, "overgang": 1.5},
-    {"tijd": 213.23, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
-    {"tijd": 213.24, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#ffb000"}, "overgang": 1.5},
-    {"tijd": 213.685, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
-    {"tijd": 213.695, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 60, "kleurtemperatuur": 2700}, "overgang": 1.5},
-    {"tijd": 214.139, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
-    {"tijd": 214.149, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 30, "kleur": "#ff7a00"}, "overgang": 1.5}
+    {"tijd": 210.048, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
+    {"tijd": 210.058, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 50, "kleurtemperatuur": 2700}, "overgang": 1.5},
+    {"tijd": 210.503, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
+    {"tijd": 210.513, "lampen": ["DJ Booth L"], "stand": {"aan": true, "helderheid": 60, "kleurtemperatuur": 2700}, "overgang": 1.5},
+    {"tijd": 210.957, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
+    {"tijd": 210.967, "lampen": ["Plant lamp"], "stand": {"aan": true, "helderheid": 30, "kleur": "#ffb000"}, "overgang": 1.5},
+    {"tijd": 211.412, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
+    {"tijd": 211.422, "lampen": ["Midden"], "stand": {"aan": true, "helderheid": 30, "kleur": "#ff7a00"}, "overgang": 1.5},
+    {"tijd": 211.866, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
+    {"tijd": 211.876, "lampen": ["Play gradient tube 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#ffb000"}, "overgang": 1.5},
+    {"tijd": 212.321, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
+    {"tijd": 212.331, "lampen": ["T zijde"], "stand": {"aan": true, "helderheid": 60, "kleurtemperatuur": 2700}, "overgang": 1.5},
+    {"tijd": 212.775, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
+    {"tijd": 212.785, "lampen": ["Trap Koen"], "stand": {"aan": true, "helderheid": 30, "kleur": "#ff7a00"}, "overgang": 1.5},
+    {"tijd": 213.23, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
+    {"tijd": 213.24, "lampen": ["B zijde"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ffb000"}, "overgang": 1.5},
+    {"tijd": 213.685, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
+    {"tijd": 213.695, "lampen": ["Hue Liane 360 rope light 1"], "stand": {"aan": true, "helderheid": 30, "kleur": "#ffb000"}, "overgang": 1.5},
+    {"tijd": 214.139, "lampen": ["Chrystal K"], "stand": {"aan": true, "helderheid": 85, "kleurtemperatuur": 2700}, "overgang": 0.2},
+    {"tijd": 214.149, "lampen": ["DJ Booth R"], "stand": {"aan": true, "helderheid": 40, "kleur": "#ffb000"}, "overgang": 1.5}
   ]
 }

@@ -85,11 +85,13 @@
   }
 
   // Stand per lamp in een look: eerst 'lampen' op naam, dan 'patroon' (kleuren om en om), dan 'alle'.
+  // Noemt een look alleen lampen op naam (geen 'alle' of 'patroon'), dan doen andere lampen niet mee: null.
   function lookStateFor(look, light, index) {
     var named = look.lampen && Object.keys(look.lampen).filter(function (n) {
       return n.toLowerCase() === String(light.name).toLowerCase();
     })[0];
     if (named) return look.lampen[named];
+    if (look.lampen && !look.alle && !(look.patroon && look.patroon.length)) return null;
     var base = {};
     var alle = look.alle || {};
     for (var k in alle) base[k] = alle[k];

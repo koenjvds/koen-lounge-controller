@@ -184,7 +184,7 @@ a { color: var(--led); }
         <label class="fld" style="flex:0 1 140px">Licht eerder (ms)<input id="latency" type="number" inputmode="numeric" min="-1000" max="1000" step="10"></label>
       </div>
       <div class="row">
-        <button class="btn primary" id="btn-install">Show op bridge zetten</button>
+        <button class="btn" id="btn-install">Show opnieuw op bridge zetten</button>
         <button class="btn" id="btn-inventory">Alle lampen kopiëren voor Claude</button>
       </div>
       <ul class="warn" id="warnings" hidden></ul>
@@ -194,13 +194,13 @@ a { color: var(--led); }
         <button class="btn" id="btn-save">Show opslaan</button>
       </div>
       <p>Licht eerder: positief als de lampen te laat reageren, negatief bij een bluetoothspeaker (die loopt achter).</p>
-      <p class="versie">Versie 5 december 2026 · 2</p>
+      <p class="versie">Versie 5 december 2026 · 3</p>
       <p>De show draait vanzelf mee met de muziek. Tik een look om hem live te zetten. Met <b>Rec</b> aan zet je die look op dat moment in de show; kopieer daarna de show en stuur hem naar Claude.</p>
     </div>
   </details>
 </main>
 
-<script src="show-core.js?v=20261205b"></script>
+<script src="show-core.js?v=20261205c"></script>
 <script>
 (function () {
   "use strict";
@@ -249,10 +249,10 @@ a { color: var(--led); }
 
   // Live tijdens de show: direct versturen, met een emmertje van max. 10 per seconde.
   // Scènewissels gaan altijd voor; een lampeffect dat te laat zou komen vervalt.
-  var bucket = { tokens: 4, last: performance.now() };
+  var bucket = { tokens: 10, last: performance.now() };
   function refill() {
     var now = performance.now();
-    bucket.tokens = Math.min(4, bucket.tokens + (now - bucket.last) / 100);
+    bucket.tokens = Math.min(10, bucket.tokens + (now - bucket.last) / 100);
     bucket.last = now;
   }
   function live(method, path, body, priority) {
@@ -298,6 +298,11 @@ a { color: var(--led); }
   }
 
   function testConnection() {
+    var p = verbind();
+    state.connecting = p.then(function () { state.connecting = null; }, function () { state.connecting = null; });
+    return state.connecting;
+  }
+  function verbind() {
     $("cert-help").hidden = true;
     if (!state.ip) return findBridge();
     return probe(state.ip).then(connected).catch(function () {
@@ -362,17 +367,33 @@ a { color: var(--led); }
       if (state.group && state.groups[state.group]) sel.value = state.group; else state.group = sel.value;
       store.set("group", state.group);
       matchScenes(r[2]);
+      findShowGroup();
       prepareFx();
       var g = state.groups[state.group];
       setConnected(true, g ? g.name : "Verbonden");
       var missing = usedLooks().filter(function (n) { return !state.scenes[n]; }).length;
-      if (missing) log(missing + " look(s) staan nog niet op de bridge: tik op ‘Show op bridge zetten’.");
-      else if (!installedOk()) log("‘" + (state.show.naam || "Deze show") + "’ staat nog niet op de bridge: tik op ‘Show op bridge zetten’.");
-      else log("Klaar voor ‘" + (state.show.naam || "de show") + "’.", "ok");
+      // Staat de show niet (of in een oudere versie) op de bridge? Dan zet de app hem er zelf op.
+      if ((missing || !installedOk() || !state.showGroup) && !state.installing) installShow();
+      else if (!state.installing) log("Klaar voor ‘" + (state.show.naam || "de show") + "’.", "ok");
     }).catch(function (e) { log(e.message, "err"); });
   }
 
   function usedLooks() { return Object.keys(state.norm.looks); }
+
+  // ---------- eigen lampgroep voor de show: alleen de showlampen, scènes zoals in de Hue-app ----------
+  function showGroupName() { return (state.show.scene_prefix || "KL") + " Show"; }
+  function findShowGroup() {
+    var name = showGroupName();
+    state.showGroup = Object.keys(state.groups).filter(function (g) {
+      return state.groups[g].name === name && state.groups[g].type === "LightGroup";
+    })[0] || null;
+  }
+  function ensureShowGroup(ids) {
+    if (state.showGroup) return bridge("PUT", "/groups/" + state.showGroup, { lights: ids }).then(function () { return state.showGroup; });
+    return bridge("POST", "/groups", { name: showGroupName(), type: "LightGroup", lights: ids })
+      .then(function (d) { state.showGroup = d[0].success.id; return state.showGroup; });
+  }
+  function target() { return state.showGroup || state.group || "0"; }
 
   // Scènes zijn lampscènes met alleen de showlampen; we vinden ze terug op naam.
   function matchScenes(scenes) {
@@ -400,30 +421,43 @@ a { color: var(--led); }
     return g.lights.map(function (lid) { return { id: lid, light: state.lights[lid] }; }).filter(function (x) { return x.light; });
   }
 
-  // Elke look wordt één lampscène met alleen de lampen die in de look staan. Bestaat hij al, dan wordt hij vervangen.
+  // Elke look wordt één scène op de eigen showgroep (zoals in de Hue-app). Bestaat hij al, dan wordt hij vervangen.
+  // Lukt een eigen groep niet, dan valt de app terug op lampscènes.
   function installShow() {
+    if (state.installing) return state.installing;
     var lights;
-    try { lights = showLights(); } catch (e) { return log(e.message, "err"); }
-    var names = usedLooks(), i = 0;
+    try { lights = showLights(); } catch (e) { log(e.message, "err"); return Promise.resolve(); }
+    var ids = lights.map(function (x) { return x.id; });
+    var names = usedLooks(), i = 0, groupId = null;
+    $("btn-install").disabled = true;
+    log("Show wordt op de bridge gezet…");
     var next = function () {
       if (i >= names.length) {
         store.set(installKey(), fingerprint(state.show));
-        log("Show staat op de bridge: " + names.length + " scènes.", "ok"); prepareFx(); return;
+        log("Klaar voor ‘" + (state.show.naam || "de show") + "’ (" + names.length + " scènes op de bridge).", "ok");
+        prepareFx(); return;
       }
       var name = names[i], look = state.norm.looks[name]; i++;
-      log("Scène " + i + "/" + names.length + ": " + name);
-      var states = {}, ids = [];
+      log("Show op de bridge zetten: " + i + "/" + names.length);
+      var states = {}, lampIds = [];
       lights.forEach(function (x, n) {
         var st = C.lookStateFor(look, x.light, n);
-        if (st) { states[x.id] = C.toLightState(st, x.light); ids.push(x.id); }
+        if (st) { states[x.id] = C.toLightState(st, x.light); lampIds.push(x.id); }
+        else if (groupId) states[x.id] = { on: false };
       });
+      var body = groupId
+        ? { name: C.sceneName(state.show, name), type: "GroupScene", group: String(groupId), recycle: false, lightstates: states }
+        : { name: C.sceneName(state.show, name), type: "LightScene", lights: lampIds, recycle: false, lightstates: states };
       var old = state.scenes[name];
       var p = old ? bridge("DELETE", "/scenes/" + old).catch(function () {}) : Promise.resolve();
-      return p.then(function () {
-        return bridge("POST", "/scenes", { name: C.sceneName(state.show, name), type: "LightScene", lights: ids, recycle: false, lightstates: states });
-      }).then(function (d) { state.scenes[name] = d[0].success.id; }).then(next);
+      return p.then(function () { return bridge("POST", "/scenes", body); })
+        .then(function (d) { state.scenes[name] = d[0].success.id; }).then(next);
     };
-    Promise.resolve().then(next).catch(function (e) { log("Installeren mislukt: " + e.message, "err"); });
+    state.installing = ensureShowGroup(ids).then(function (gid) { groupId = gid; }, function () { state.showGroup = null; })
+      .then(next)
+      .catch(function (e) { log("Op de bridge zetten mislukt: " + e.message, "err"); })
+      .then(function () { state.installing = null; $("btn-install").disabled = false; });
+    return state.installing;
   }
 
   // Lampnamen in de effecten koppelen aan lamp-id's en v1-standen alvast uitrekenen.
@@ -448,7 +482,7 @@ a { color: var(--led); }
     state.activeLook = name; renderActive();
     var sid = state.scenes[name];
     if (!sid) { log("Look ‘" + name + "’ staat nog niet op de bridge.", "err"); return; }
-    live("PUT", "/groups/0/action", { scene: sid, transitiontime: Math.round(transition * 10) }, true);
+    live("PUT", "/groups/" + target() + "/action", { scene: sid, transitiontime: Math.round(transition * 10) }, true);
   }
 
   function fireCue(c, quick) {
@@ -486,8 +520,21 @@ a { color: var(--led); }
     if (state.pointer >= 0) fireCue(state.tl[state.pointer], quick);
   }
 
-  function play() {
+  function play(zonderWachten) {
     if (state.playing) return pause();
+    // Nog niet verbonden? Eerst verbinden (en zo nodig de show op de bridge zetten), dan pas starten.
+    if (zonderWachten !== true && state.ip && state.key && !Object.keys(state.lights).length) {
+      log("Verbinden met de bridge…");
+      return (state.connecting || testConnection()).then(function () {
+        if (!Object.keys(state.lights).length) log("Geen verbinding met de bridge: de show start zonder licht.", "err");
+        if (!state.playing) play(true);
+      });
+    }
+    if (state.installing) {
+      log("Even geduld: de show wordt eerst op de bridge gezet, daarna start hij vanzelf.");
+      state.installing.then(function () { if (!state.playing) play(); });
+      return;
+    }
     state.playing = true; state.dropped = 0;
     if (hasAudio()) audio.play().catch(function (e) { log("Afspelen lukt niet: " + e.message, "err"); });
     else state.clockStart = performance.now();
@@ -663,7 +710,7 @@ a { color: var(--led); }
   function installedOk() { return store.get(installKey(), null) === fingerprint(state.show); }
 
   // ---------- bediening koppelen ----------
-  $("btn-play").addEventListener("click", play);
+  $("btn-play").addEventListener("click", function () { play(); });
   $("btn-start").addEventListener("click", function () { seek(0); });
   $("btn-rec").addEventListener("click", function () {
     state.rec = !state.rec; this.setAttribute("aria-pressed", String(state.rec));
@@ -725,9 +772,9 @@ a { color: var(--led); }
   $("pad-blackout").addEventListener("click", function () {
     if (state.norm.looks.Blackout && state.scenes.Blackout) { state.activeCue = null; return recallLook("Blackout", 0.3); }
     state.activeLook = null; renderActive();
-    if (state.group) live("PUT", "/groups/" + state.group + "/action", { on: false, transitiontime: 3 }, true);
+    live("PUT", "/groups/" + target() + "/action", { on: false, transitiontime: 3 }, true);
   });
-  $("pad-flash").addEventListener("click", function () { if (state.group) live("PUT", "/groups/" + state.group + "/action", { alert: "select" }, true); });
+  $("pad-flash").addEventListener("click", function () { live("PUT", "/groups/" + target() + "/action", { alert: "select" }, true); });
   $("pad-restore").addEventListener("click", function () {
     var c = state.pointer >= 0 ? state.tl[state.pointer] : state.tl[0]; if (c) fireCue(c, true);
   });
@@ -736,7 +783,7 @@ a { color: var(--led); }
     var v = this.value; $("master-out").textContent = v + "%";
     clearTimeout(masterTimer);
     masterTimer = setTimeout(function () {
-      if (state.group) live("PUT", "/groups/" + state.group + "/action", { bri: Math.round(v / 100 * 254), transitiontime: 2 }, true);
+      live("PUT", "/groups/" + target() + "/action", { bri: Math.round(v / 100 * 254), transitiontime: 2 }, true);
     }, 250);
   });
   $("speed").addEventListener("input", function () { $("speed-out").textContent = SPEEDS[+this.value] + "×"; });

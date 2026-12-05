@@ -185,7 +185,7 @@ a { color: var(--led); }
       </div>
       <div class="row">
         <button class="btn primary" id="btn-install">Show op bridge zetten</button>
-        <button class="btn" id="btn-inventory">Lampen kopiëren voor Claude</button>
+        <button class="btn" id="btn-inventory">Alle lampen kopiëren voor Claude</button>
       </div>
       <ul class="warn" id="warnings" hidden></ul>
       <div class="row">
@@ -194,13 +194,13 @@ a { color: var(--led); }
         <button class="btn" id="btn-save">Show opslaan</button>
       </div>
       <p>Licht eerder: positief als de lampen te laat reageren, negatief bij een bluetoothspeaker (die loopt achter).</p>
-      <p class="versie">Versie 5 december 2026</p>
+      <p class="versie">Versie 5 december 2026 · 2</p>
       <p>De show draait vanzelf mee met de muziek. Tik een look om hem live te zetten. Met <b>Rec</b> aan zet je die look op dat moment in de show; kopieer daarna de show en stuur hem naar Claude.</p>
     </div>
   </details>
 </main>
 
-<script src="show-core.js?v=20261205"></script>
+<script src="show-core.js?v=20261205b"></script>
 <script>
 (function () {
   "use strict";
@@ -752,14 +752,18 @@ a { color: var(--led); }
   });
   $("latency").addEventListener("change", function () { state.show.latentie_ms = Math.max(-1000, Math.min(1000, +this.value || 0)); store.set("show.v2", state.show); });
   $("btn-install").addEventListener("click", installShow);
+  // Alle lampen van de bridge, per ruimte: zo kan Claude ook lampen uit de keuken of bij de tv in een show zetten.
   $("btn-inventory").addEventListener("click", function () {
-    var lights;
-    try { lights = groupLights(); } catch (e) { return log(e.message, "err"); }
-    var inv = { ruimte: state.groups[state.group].name, lampen: lights.map(function (x) {
-      var caps = C.lightCaps(x.light);
-      return { naam: x.light.name, type: x.light.type, kleur: caps.color, wittinten: caps.ct ? Math.round(1e6 / caps.ct.max) + "-" + Math.round(1e6 / caps.ct.min) + "K" : null };
-    }) };
-    copyText(JSON.stringify(inv, null, 2), "Lampen gekopieerd. Plak ze in je chat met Claude.");
+    if (!Object.keys(state.lights).length) return log("Maak eerst verbinding met de bridge.", "err");
+    var info = function (id) {
+      var l = state.lights[id], caps = C.lightCaps(l);
+      return { naam: l.name, type: l.type, kleur: caps.color, wittinten: caps.ct ? Math.round(1e6 / caps.ct.max) + "-" + Math.round(1e6 / caps.ct.min) + "K" : null };
+    };
+    var kamers = Object.keys(state.groups).filter(function (gid) { return state.groups[gid].type === "Room"; })
+      .map(function (gid) { var g = state.groups[gid]; return { ruimte: g.name, lampen: g.lights.filter(function (id) { return state.lights[id]; }).map(info) }; });
+    var gebieden = Object.keys(state.groups).filter(function (gid) { return state.groups[gid].type === "Entertainment"; })
+      .map(function (gid) { var g = state.groups[gid]; return { gebied: g.name, lampen: g.lights.map(function (id) { return state.lights[id] ? state.lights[id].name : id; }) }; });
+    copyText(JSON.stringify({ ruimtes: kamers, entertainmentgebieden: gebieden }, null, 2), "Alle lampen gekopieerd. Plak ze in je chat met Claude.");
   });
   $("show-file").addEventListener("change", function () {
     var f = this.files[0]; if (!f) return;

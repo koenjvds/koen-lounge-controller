@@ -44,6 +44,13 @@ header h1 { margin: 0; font-size: 1rem; letter-spacing: .14em; text-transform: u
 .dot.on { background: var(--ok); box-shadow: 0 0 8px var(--ok); }
 .icon-btn { background: var(--deck); border: 1px solid var(--pad-edge); border-radius: 10px; padding: 6px 10px; font-size: .8rem; }
 
+/* Showkeuze bovenin */
+.showbar { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 8px;
+  background: var(--deck); border: 1px solid var(--pad-edge); border-radius: 12px; padding: 6px 6px 6px 12px; }
+.showbar label { font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.showbar select { background: #0b0b0d; border: 1px solid var(--pad-edge); border-radius: 8px; padding: 8px; font-size: 16px; color: var(--ink); min-width: 0; width: 100%; }
+.versie { font: .72rem var(--mono); color: var(--muted); }
+
 /* Timecode-venster */
 .tc { background: #0b0b0d; border: 1px solid #000; border-radius: 12px; padding: 12px 14px; box-shadow: inset 0 2px 10px #000; }
 .tc-time { font: 600 clamp(2rem, 11vw, 3.1rem)/1 var(--mono); color: var(--led); letter-spacing: .02em; text-shadow: 0 0 12px #ffb00055; font-variant-numeric: tabular-nums; }
@@ -120,6 +127,12 @@ a { color: var(--led); }
     <span class="status"><span class="dot" id="conn-dot"></span><span id="conn-text">Niet verbonden</span></span>
   </header>
 
+  <div class="showbar">
+    <label for="show-pick">Show</label>
+    <select id="show-pick"></select>
+    <button class="btn primary" id="btn-pick">Laden</button>
+  </div>
+
   <section class="tc" aria-label="Timecode">
     <div class="tc-time" id="tc">00:00:00:00</div>
     <div class="tc-meta"><span>Nu <b id="cur-cue">–</b></span><span>Volgende <b id="next-cue">–</b></span></div>
@@ -155,10 +168,6 @@ a { color: var(--led); }
   <details class="setup" id="setup">
     <summary>Instellingen en show</summary>
     <div class="setup-body">
-      <div class="row">
-        <label class="fld">Show<select id="show-pick"></select></label>
-        <button class="btn primary" id="btn-pick">Laden</button>
-      </div>
       <p>Je iPhone moet op hetzelfde netwerk zitten als de Hue Bridge; of de bridge met een kabel of via wifi is aangesloten maakt niet uit. Krijgt de bridge een nieuw adres, dan zoekt de app hem vanzelf op. Lukt dat niet: het IP-adres staat in de Hue-app onder Instellingen → Bridges → ⓘ.</p>
       <div class="row">
         <label class="fld">IP-adres bridge<input id="ip" inputmode="decimal" placeholder="192.168.1.20" autocomplete="off"></label>
@@ -185,12 +194,13 @@ a { color: var(--led); }
         <button class="btn" id="btn-save">Show opslaan</button>
       </div>
       <p>Licht eerder: positief als de lampen te laat reageren, negatief bij een bluetoothspeaker (die loopt achter).</p>
+      <p class="versie">Versie 5 december 2026</p>
       <p>De show draait vanzelf mee met de muziek. Tik een look om hem live te zetten. Met <b>Rec</b> aan zet je die look op dat moment in de show; kopieer daarna de show en stuur hem naar Claude.</p>
     </div>
   </details>
 </main>
 
-<script src="show-core.js"></script>
+<script src="show-core.js?v=20261205"></script>
 <script>
 (function () {
   "use strict";
@@ -397,7 +407,7 @@ a { color: var(--led); }
     var names = usedLooks(), i = 0;
     var next = function () {
       if (i >= names.length) {
-        store.set("installed." + state.ip, fingerprint(state.show));
+        store.set(installKey(), fingerprint(state.show));
         log("Show staat op de bridge: " + names.length + " scènes.", "ok"); prepareFx(); return;
       }
       var name = names[i], look = state.norm.looks[name]; i++;
@@ -649,7 +659,8 @@ a { color: var(--led); }
     for (var i = 0; i < str.length; i++) h = ((h * 33) ^ str.charCodeAt(i)) >>> 0;
     return h.toString(36);
   }
-  function installedOk() { return store.get("installed." + state.ip, null) === fingerprint(state.show); }
+  function installKey() { return "installed." + state.ip + "." + (state.show.scene_prefix || "KL"); }
+  function installedOk() { return store.get(installKey(), null) === fingerprint(state.show); }
 
   // ---------- bediening koppelen ----------
   $("btn-play").addEventListener("click", play);
